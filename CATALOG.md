@@ -130,36 +130,36 @@ Project | Language | Description | Topics
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[busy-bridge](https://github.com/LynnColeArt/busy-bridge) | Python | The busy bridge. Allows any skill based agent system to use Busy tooling and services. | —
+[busy-bridge](https://github.com/LynnColeArt/busy-bridge) | Python | The busy bridge. Allows any skill based agent system to use Busy tooling and services. | ai-agents, busy38, python
 [busy-installer](https://github.com/LynnColeArt/busy-installer) | Python | Busy installer orchestration utility | busy38, installer, python
 [busy38-discord](https://github.com/LynnColeArt/busy38-discord) | Python | A reference implementation of Discord for agents, written as a plugin for Busy38 Release Candidate D | ai-agents, discord, project-management
-[busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) | Shell | Busy38 doc-ingest plugin utilities | —
+[busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) | Shell | Busy38 doc-ingest plugin utilities | busy38, document-ingestion, shell
 [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) | Python | Busy38 management web UI for operational control | busy38, python, web-ui
-[Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) | Python | Microsoft Teams integration for Busy38 AI orchestrator | —
-[busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) | Python | Busy38 Telegram integration toolkit | —
-[openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | —
-[openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) | Python | OpenClaw Canvas component ported for Busy38 - visual presentation layer for agent workflows | —
+[Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) | Python | Microsoft Teams integration for Busy38 AI orchestrator | busy38, microsoft-teams, python
+[busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) | Python | Busy38 Telegram integration toolkit | busy38, python, telegram
+[openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | browser-automation, busy38, openclaw, python
+[openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) | Python | OpenClaw Canvas component ported for Busy38 - visual presentation layer for agent workflows | busy38, openclaw, python, visualization
 
 ## Applications and publishing
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[AdequateGalleryGenerator](https://github.com/LynnColeArt/AdequateGalleryGenerator) | Go | Turn a folder of images into a static gallery with thumbnails and a lightbox. | —
-[better-cal](https://github.com/LynnColeArt/better-cal) | Go | API contracts and test fixtures for a Cal.diy replacement. | —
-[invoice-manager](https://github.com/LynnColeArt/invoice-manager) | Zig | A typographically correct invoice management system for creating beautiful invoices. | —
-[lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website) | Nunjucks | The repo for my personal website. | —
-[school-calc](https://github.com/LynnColeArt/school-calc) | TypeScript | Calculator app for parents, so they can help their teenagers with math homework. | —
+[AdequateGalleryGenerator](https://github.com/LynnColeArt/AdequateGalleryGenerator) | Go | Turn a folder of images into a static gallery with thumbnails and a lightbox. | go, image-gallery, static-site-generator
+[better-cal](https://github.com/LynnColeArt/better-cal) | Go | API contracts and test fixtures for a Cal.diy replacement. | api-contracts, go, scheduling
+[invoice-manager](https://github.com/LynnColeArt/invoice-manager) | Zig | A typographically correct invoice management system for creating beautiful invoices. | invoicing, typography, zig
+[lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website) | Nunjucks | The repo for my personal website. | nunjucks, personal-website
+[school-calc](https://github.com/LynnColeArt/school-calc) | TypeScript | Calculator app for parents, so they can help their teenagers with math homework. | calculator, mathematics, typescript
 [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | JavaScript | A simple Chromium plugin for downloading and archiving your Anthropic AI chats with Claude 3 models | ai, ai-training, backup-utility, data-modelling
-[wordling](https://github.com/LynnColeArt/wordling) | Python | Faithful WordPerfect 5.1 for DOS reimplementation for Linux in Go and Bubble Tea. Apache-2.0. | —
+[wordling](https://github.com/LynnColeArt/wordling) | Python | Faithful WordPerfect 5.1 for DOS reimplementation for Linux in Go and Bubble Tea. Apache-2.0. | bubbletea, go, word-processor, wordperfect
 
 ## Experiments and curiosities
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[emoji-encoder](https://github.com/LynnColeArt/emoji-encoder) | HTML | Hide secret messages in plain sight using invisible Unicode variation selectors! | —
-[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Hamster Dance Auditions — fleet mission: React CRUD + sqlite (built by Fleet Kitty, 2026-11-09) | —
-[InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | A test repo | —
-[noai](https://github.com/LynnColeArt/noai) | Python | Protect your voice. Remove your words. A satirical, structure-preserving HTML garbler with unnecessarily serious engineering. | —
+[emoji-encoder](https://github.com/LynnColeArt/emoji-encoder) | HTML | Hide secret messages in plain sight using invisible Unicode variation selectors! | emoji, html, steganography
+[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Hamster Dance Auditions — fleet mission: React CRUD + sqlite (built by Fleet Kitty, 2026-11-09) | crud, javascript, react, sqlite
+[InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | A test repo | test-project, typescript
+[noai](https://github.com/LynnColeArt/noai) | Python | Protect your voice. Remove your words. A satirical, structure-preserving HTML garbler with unnecessarily serious engineering. | html, python, satire
 
 ## Forks
 
