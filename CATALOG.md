@@ -120,9 +120,9 @@ Project | Language | Description | Topics
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [agent-notebook](https://github.com/LynnColeArt/agent-notebook) | PHP | Markdown notebook with a PHP and SQLite API for agents. | ai-agents, markdown, php, sqlite
-[insensitive-claude](https://github.com/LynnColeArt/insensitive-claude) | — | Advanced terminal agent for disciplined software tasks, tool routing, and refusal-aware execution. | —
+[insensitive-claude](https://github.com/LynnColeArt/insensitive-claude) | — | Advanced terminal agent for disciplined software tasks, tool routing, and refusal-aware execution. | ai-agents, cli
 [Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) | Go | Embeddable Go SDK for hierarchical, auditable agent state and memory | agent-memory, ai-agents, go
-[mini-blusky](https://github.com/LynnColeArt/mini-blusky) | Go | The Mini Agent for bluesky. Should be able to run an entire bluesky account, contribute to conversations and remember things! | —
+[mini-blusky](https://github.com/LynnColeArt/mini-blusky) | Go | The Mini Agent for bluesky. Should be able to run an entire bluesky account, contribute to conversations and remember things! | ai-agents, bluesky, go
 [squidkeys](https://github.com/LynnColeArt/squidkeys) | Go | Encrypted credential vault for agents and developer tools, with local MCP and scoped HTTP access. | credential-management, go, mcp
 [Thimble](https://github.com/LynnColeArt/Thimble) | Go | A foundational card based memory system for older Woven/Busy class AI agent systems. | agent-memory, ai-agents, go
 
@@ -131,10 +131,10 @@ Project | Language | Description | Topics
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [busy-bridge](https://github.com/LynnColeArt/busy-bridge) | Python | The busy bridge. Allows any skill based agent system to use Busy tooling and services. | —
-[busy-installer](https://github.com/LynnColeArt/busy-installer) | Python | Busy installer orchestration utility | —
+[busy-installer](https://github.com/LynnColeArt/busy-installer) | Python | Busy installer orchestration utility | busy38, installer, python
 [busy38-discord](https://github.com/LynnColeArt/busy38-discord) | Python | A reference implementation of Discord for agents, written as a plugin for Busy38 Release Candidate D | ai-agents, discord, project-management
 [busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) | Shell | Busy38 doc-ingest plugin utilities | —
-[busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) | Python | Busy38 management web UI for operational control | —
+[busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) | Python | Busy38 management web UI for operational control | busy38, python, web-ui
 [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) | Python | Microsoft Teams integration for Busy38 AI orchestrator | —
 [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) | Python | Busy38 Telegram integration toolkit | —
 [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | —
