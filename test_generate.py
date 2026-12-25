@@ -40,6 +40,13 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Status update", profile)
         self.assertIn("CATALOG.md#tools) | Software engineering | 1", profile)
 
+    def test_reviewed_descriptions_override_metadata_in_both_indexes(self):
+        config = dict(self.config, summaries={"known": "Reviewed summary."})
+        pages = render([project("known")], config)
+        for filename in ("PROJECTS.md", "CATALOG.md"):
+            self.assertEqual(pages[filename].count("Reviewed summary."), 1)
+            self.assertNotIn(r"A \| B", pages[filename])
+
     def test_invalid_inventory(self):
         for repos in ([], [project("x"), project("x")]):
             with self.assertRaises(ValueError):
