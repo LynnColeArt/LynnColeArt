@@ -67,8 +67,8 @@ Project | Language | Description | Topics
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [Frumpy](https://github.com/LynnColeArt/Frumpy) | Fortran | A Fortran 2018 NumPy-compatible array engine. | fortran, multidimensional-arrays, numerical-computing
-[gemm-related](https://github.com/LynnColeArt/gemm-related) | — | Placeholder for matrix multiplication kernel experiments. | —
-[gofann](https://github.com/LynnColeArt/gofann) | Go | Gofann is a port, and possibly, later, a reimagining of the fann library, implemented in go. | —
+[gemm-related](https://github.com/LynnColeArt/gemm-related) | — | Placeholder for matrix multiplication kernel experiments. | gemm
+[gofann](https://github.com/LynnColeArt/gofann) | Go | Gofann is a port, and possibly, later, a reimagining of the fann library, implemented in go. | fann, go, neural-networks
 [guda](https://github.com/LynnColeArt/guda) | Go | A High-Performance CPU-Based CUDA-Compatible Linear Algebra Library | ai, blas, cuda, inference, llm-inference
 [Mizu](https://github.com/LynnColeArt/Mizu) | Fortran | Work in progress inference layer optimized for small agent systems | ai-agents, fortran, inference
 [Monocle](https://github.com/LynnColeArt/Monocle) | Python | HTTP service for generating text and image embeddings. | agents, ai, embedding, llm, pg-vector, vector
@@ -81,12 +81,12 @@ Project | Language | Description | Topics
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Python | Independent peer review of terrafying/ai-torture-chamber: reasoning, reproducibility, and activation steering experiments with bodily controls. | —
-[darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) | Go | A golang port of the darwin godel experiment. | —
+[ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Python | Independent peer review of terrafying/ai-torture-chamber: reasoning, reproducibility, and activation steering experiments with bodily controls. | activation-steering, python, reproducibility
+[darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) | Go | A golang port of the darwin godel experiment. | ai-agents, go, self-improvement
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | C++ | Research prototype for executable associative memory inside transformer inference | artificial-intelligence, associative-memory, cpp, fortran, llama-cpp, llm, research, vector-search
-[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Go | A code generation test using Gemma4 31b with the claude harness | —
-[PEE](https://github.com/LynnColeArt/PEE) | — | A benchmark for evaluating enterprise-shaped full-stack construction, workflow coherence, durable state, and QA recovery in autonomous coding agents. | —
-[qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) | Python | A 541 MiB LibreOffice workbook that stores all the weights of Qwen 3.5 0.8B in 31,280 cells. | —
+[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Go | A code generation test using Gemma4 31b with the claude harness | code-generation, gemma, go
+[PEE](https://github.com/LynnColeArt/PEE) | — | A benchmark for evaluating enterprise-shaped full-stack construction, workflow coherence, durable state, and QA recovery in autonomous coding agents. | benchmark, full-stack
+[qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) | Python | A 541 MiB LibreOffice workbook that stores all the weights of Qwen 3.5 0.8B in 31,280 cells. | libreoffice, python, qwen
 
 ## Git and local infrastructure
 
@@ -94,7 +94,7 @@ Project | Language | Description | Topics
 --- | --- | --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Go | Client-side Go port of Floci AWS emulator: S3, SQS, DynamoDB. No Docker, no JVM. Function-by-function, Floci as wire oracle. | —
 [gat](https://github.com/LynnColeArt/gat) | Go | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts. | —
-[gittorrent](https://github.com/LynnColeArt/gittorrent) | Zig | Distributed headless Git protocol | —
+[gittorrent](https://github.com/LynnColeArt/gittorrent) | Zig | Distributed headless Git protocol | distributed-systems, git, zig
 [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew casks from Lynn Cole Art | —
 [hubnot](https://github.com/LynnColeArt/hubnot) | Go | Repository-native distributed collaboration built on Git | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
 [region127](https://github.com/LynnColeArt/region127) | Zig | We have AWS at home. Eight AWS-compatible services on 127.0.0.1, available as a single Zig binary or an embeddable library. | aws, aws-emulator, integration-testing, local-development, zig
