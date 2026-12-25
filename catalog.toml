@@ -1,0 +1,126 @@
+[summaries]
+Crunchy = "Translate between music notation formats."
+Intercal4 = "An esolang where PLEASE requires THANKYOU and I/O requires paperwork."
+Monocle = "HTTP service for generating text and image embeddings."
+AI-Maintainability-Analyzer = "Assess Python and configuration complexity for AI-assisted maintenance."
+gpm = "Manage Go packages, scripts, workspaces and binary installations."
+AdequateGalleryGenerator = "Turn a folder of images into a static gallery with thumbnails and a lightbox."
+scoundrill-tablet = "Tablet pressure curves for drawing applications."
+scoundrill-texture-painting = "Libraries for painting and rendering textures on 3D surfaces."
+screenwriter = "Organize screenplay data for AI-assisted film production."
+better-cal = "API contracts and test fixtures for a Cal.diy replacement."
+agent-notebook = "Markdown notebook with a PHP and SQLite API for agents."
+gemm-related = "Placeholder for matrix multiplication kernel experiments."
+
+[sections]
+"Graphics and imaging" = [
+    "trace-it",
+    "relief",
+    "openheic",
+    "stickman",
+    "libforward",
+    "krita-brushes",
+    "scoundrill-tablet",
+    "scoundrill-texture-painting",
+    "imposter",
+    "MaterialSwitcherCC4Unity",
+    "AsciiArtConverter",
+    "ImageGrabber",
+    "NoiseBender",
+    "Paneful",
+    "ExquisiteCorpse",
+]
+"Film, audio and capture" = [
+    "screenwriter",
+    "pontificate",
+    "motion-maker",
+    "Screenship",
+    "transcriber",
+    "voice-changer",
+    "saccharin-voice-changer",
+    "Crunchy",
+]
+"Languages and compilers" = [
+    "glamin",
+    "Phlame",
+    "gwbc",
+    "ziggify",
+    "shorthand",
+    "ruby-tumbler-",
+    "Intercal4",
+]
+"Numerical computing and machine learning" = [
+    "Frumpy",
+    "guda",
+    "sporkle",
+    "sdzig",
+    "Mizu",
+    "Qwenywhere",
+    "Monocle",
+    "socialgnn",
+    "gofann",
+    "gemm-related",
+]
+"Research and benchmarks" = [
+    "ai-hotbox",
+    "glamin-experiment-1",
+    "darwin-go-del",
+    "PEE",
+    "qwen-in-a-spreadsheet",
+    "invoice-manager-go",
+]
+"Git and local infrastructure" = [
+    "hubnot",
+    "gittorrent",
+    "workbox",
+    "gat",
+    "region127",
+    "flocigo",
+    "homebrew-tools",
+]
+"Data and developer tools" = [
+    "ShovelerDB",
+    "schema-baron",
+    "Inkbite",
+    "gpm",
+    "spindle",
+    "spindle-python",
+    "captainhook",
+    "AI-Maintainability-Analyzer",
+    "purple-php",
+    "purple-php-provider-bedrock",
+]
+"Agents and memory" = [
+    "squidkeys",
+    "Kilo-SDK",
+    "Thimble",
+    "agent-notebook",
+    "mini-blusky",
+    "insensitive-claude",
+]
+"Busy38" = [
+    "busy-installer",
+    "busy38-management-ui",
+    "openclaw-browser-for-busy38",
+    "busy38-discord",
+    "busy38-doc-ingest",
+    "busy38-telegram",
+    "busy-bridge",
+    "openclaw-canvas-for-busy38",
+    "Busy38-Teams",
+]
+"Applications and publishing" = [
+    "wordling",
+    "invoice-manager",
+    "AdequateGalleryGenerator",
+    "better-cal",
+    "school-calc",
+    "lynncoleart-website",
+    "The-Claudinator",
+]
+"Experiments and curiosities" = [
+    "hamster-dance-auditions-test",
+    "noai",
+    "InsideRS",
+    "emoji-encoder",
+]
