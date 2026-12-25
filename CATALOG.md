@@ -92,39 +92,39 @@ Project | Language | Description | Topics
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[flocigo](https://github.com/LynnColeArt/flocigo) | Go | Client-side Go port of Floci AWS emulator: S3, SQS, DynamoDB. No Docker, no JVM. Function-by-function, Floci as wire oracle. | —
-[gat](https://github.com/LynnColeArt/gat) | Go | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts. | —
+[flocigo](https://github.com/LynnColeArt/flocigo) | Go | Client-side Go port of Floci AWS emulator: S3, SQS, DynamoDB. No Docker, no JVM. Function-by-function, Floci as wire oracle. | aws, emulation, go, local-development
+[gat](https://github.com/LynnColeArt/gat) | Go | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts. | cli, git, go
 [gittorrent](https://github.com/LynnColeArt/gittorrent) | Zig | Distributed headless Git protocol | distributed-systems, git, zig
-[homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew casks from Lynn Cole Art | —
+[homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew casks from Lynn Cole Art | homebrew, homebrew-cask, ruby
 [hubnot](https://github.com/LynnColeArt/hubnot) | Go | Repository-native distributed collaboration built on Git | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
 [region127](https://github.com/LynnColeArt/region127) | Zig | We have AWS at home. Eight AWS-compatible services on 127.0.0.1, available as a single Zig binary or an embeddable library. | aws, aws-emulator, integration-testing, local-development, zig
-[workbox](https://github.com/LynnColeArt/workbox) | TypeScript | A local browser and MCP workspace for Git and Hubnot projects | —
+[workbox](https://github.com/LynnColeArt/workbox) | TypeScript | A local browser and MCP workspace for Git and Hubnot projects | git, hubnot, mcp, typescript
 
 ## Data and developer tools
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) | Python | Assess Python and configuration complexity for AI-assisted maintenance. | —
-[captainhook](https://github.com/LynnColeArt/captainhook) | Python | Python package for cheatcode-style hooks, filters, and tags - OpenAI-style API | —
-[gpm](https://github.com/LynnColeArt/gpm) | Go | Manage Go packages, scripts, workspaces and binary installations. | —
-[Inkbite](https://github.com/LynnColeArt/Inkbite) | Go | A go native library for converting documents to markdown. Includes OCR | —
-[purple-php](https://github.com/LynnColeArt/purple-php) | PHP | Enterprise AI modernization SDK for PHP applications | —
-[purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock) | PHP | Optional AWS Bedrock provider adapter for Purple PHP. | —
+[AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) | Python | Assess Python and configuration complexity for AI-assisted maintenance. | code-quality, python, static-analysis
+[captainhook](https://github.com/LynnColeArt/captainhook) | Python | Python package for cheatcode-style hooks, filters, and tags - OpenAI-style API | hooks, openai-api, python
+[gpm](https://github.com/LynnColeArt/gpm) | Go | Manage Go packages, scripts, workspaces and binary installations. | cli, go, package-manager
+[Inkbite](https://github.com/LynnColeArt/Inkbite) | Go | A go native library for converting documents to markdown. Includes OCR | go, markdown, ocr
+[purple-php](https://github.com/LynnColeArt/purple-php) | PHP | Enterprise AI modernization SDK for PHP applications | artificial-intelligence, php, sdk
+[purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock) | PHP | Optional AWS Bedrock provider adapter for Purple PHP. | amazon-bedrock, php, sdk
 [schema-baron](https://github.com/LynnColeArt/schema-baron) | TypeScript | Open-source visual SQLite app builder that generates TypeScript apps you can run yourself. | aicode, codegen, codegenerator, crud, formbuilder, mcp, nextjs, query-builder, rad, reports, schemadesign, sqlite, typescript
-[ShovelerDB](https://github.com/LynnColeArt/ShovelerDB) | Zig | Zig-native embedded SQL/vector database for agent memory systems | —
-[spindle](https://github.com/LynnColeArt/spindle) | Go | A type-safe, high-performance hook system for Go, inspired by WordPress's plugin architecture. | —
-[spindle-python](https://github.com/LynnColeArt/spindle-python) | Python | A python port of the Spindle library for Go | —
+[ShovelerDB](https://github.com/LynnColeArt/ShovelerDB) | Zig | Zig-native embedded SQL/vector database for agent memory systems | embedded-database, sql, vector-database, zig
+[spindle](https://github.com/LynnColeArt/spindle) | Go | A type-safe, high-performance hook system for Go, inspired by WordPress's plugin architecture. | go, hooks, plugins
+[spindle-python](https://github.com/LynnColeArt/spindle-python) | Python | A python port of the Spindle library for Go | hooks, plugins, python
 
 ## Agents and memory
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[agent-notebook](https://github.com/LynnColeArt/agent-notebook) | PHP | Markdown notebook with a PHP and SQLite API for agents. | —
+[agent-notebook](https://github.com/LynnColeArt/agent-notebook) | PHP | Markdown notebook with a PHP and SQLite API for agents. | ai-agents, markdown, php, sqlite
 [insensitive-claude](https://github.com/LynnColeArt/insensitive-claude) | — | Advanced terminal agent for disciplined software tasks, tool routing, and refusal-aware execution. | —
-[Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) | Go | Embeddable Go SDK for hierarchical, auditable agent state and memory | —
+[Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) | Go | Embeddable Go SDK for hierarchical, auditable agent state and memory | agent-memory, ai-agents, go
 [mini-blusky](https://github.com/LynnColeArt/mini-blusky) | Go | The Mini Agent for bluesky. Should be able to run an entire bluesky account, contribute to conversations and remember things! | —
-[squidkeys](https://github.com/LynnColeArt/squidkeys) | Go | Encrypted credential vault for agents and developer tools, with local MCP and scoped HTTP access. | —
-[Thimble](https://github.com/LynnColeArt/Thimble) | Go | A foundational card based memory system for older Woven/Busy class AI agent systems. | —
+[squidkeys](https://github.com/LynnColeArt/squidkeys) | Go | Encrypted credential vault for agents and developer tools, with local MCP and scoped HTTP access. | credential-management, go, mcp
+[Thimble](https://github.com/LynnColeArt/Thimble) | Go | A foundational card based memory system for older Woven/Busy class AI agent systems. | agent-memory, ai-agents, go
 
 ## Busy38
 
