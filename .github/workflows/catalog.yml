@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog.toml, generate.py, .github/workflows/catalog.yml]
+    paths: [catalog.toml, generate.py, test_generate.py, .github/workflows/catalog.yml]
 
 permissions:
   contents: write
@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        # Queued refreshes can outlive the commit that triggered them.
+        with:
+          ref: main
+      - run: python3 -m unittest
       - name: Read public repositories
         env:
           GH_TOKEN: ${{ github.token }}
