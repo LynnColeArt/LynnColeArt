@@ -1,0 +1,340 @@
+# Topics A–Z
+
+[Project guide](https://github.com/LynnColeArt) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
+
+[Numbers](#numbers) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
+
+## Numbers
+
+GitHub topic | Projects
+--- | ---
+3d | [stickman](https://github.com/LynnColeArt/stickman)
+3d-graphics | [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting)
+3d-modeling | [stickman](https://github.com/LynnColeArt/stickman)
+3d-modeling-software | [stickman](https://github.com/LynnColeArt/stickman)
+3d-modeling-tools | [stickman](https://github.com/LynnColeArt/stickman)
+
+## A
+
+GitHub topic | Projects
+--- | ---
+activation-steering | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox)
+agent-memory | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development) · [Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) · [Thimble](https://github.com/LynnColeArt/Thimble)
+agentic-ai | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+agentic-workflow | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+agents | [Monocle](https://github.com/LynnColeArt/Monocle) · [stickman](https://github.com/LynnColeArt/stickman)
+ai | [Crunchy](https://github.com/LynnColeArt/Crunchy) · [guda](https://github.com/LynnColeArt/guda) · [Monocle](https://github.com/LynnColeArt/Monocle) · [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere) · [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished) · [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator)
+ai-agents | [agent-notebook](https://github.com/LynnColeArt/agent-notebook) · [busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) · [busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued) · [darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) · [insensitive-claude](https://github.com/LynnColeArt/insensitive-claude) · [jqwik](https://github.com/LynnColeArt/jqwik) (Fork) · [Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) · [mini-blusky](https://github.com/LynnColeArt/mini-blusky) · [Mizu](https://github.com/LynnColeArt/Mizu) · [Thimble](https://github.com/LynnColeArt/Thimble)
+ai-art | [Paneful](https://github.com/LynnColeArt/Paneful)
+ai-friendly | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+ai-research | [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+ai-training | [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator)
+aicode | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+amazon-bedrock | [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock)
+animation | [stickman](https://github.com/LynnColeArt/stickman)
+api-contracts | [better-cal](https://github.com/LynnColeArt/better-cal)
+art | [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse)
+artificial-intelligence | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [purple-php](https://github.com/LynnColeArt/purple-php)
+ascii-art | [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter)
+associative-memory | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Phlame](https://github.com/LynnColeArt/Phlame)
+aws | [flocigo](https://github.com/LynnColeArt/flocigo) · [region127](https://github.com/LynnColeArt/region127)
+aws-emulator | [region127](https://github.com/LynnColeArt/region127)
+
+## B
+
+GitHub topic | Projects
+--- | ---
+backup-utility | [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator)
+benchmark | [PEE](https://github.com/LynnColeArt/PEE)
+bitmap-tracing | [trace-it](https://github.com/LynnColeArt/trace-it)
+blas | [guda](https://github.com/LynnColeArt/guda)
+bluesky | [mini-blusky](https://github.com/LynnColeArt/mini-blusky)
+browser-automation | [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued)
+brushes | [krita-brushes](https://github.com/LynnColeArt/krita-brushes)
+bubbletea | [wordling](https://github.com/LynnColeArt/wordling)
+busy38 | [busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) · [busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued) · [busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) (Discontinued) · [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued) · [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued) · [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued) · [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) · [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued)
+
+## C
+
+GitHub topic | Projects
+--- | ---
+c | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer)
+calculator | [school-calc](https://github.com/LynnColeArt/school-calc)
+chat | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+chatbot | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+chrome-extension | [Screenship](https://github.com/LynnColeArt/Screenship)
+cli | [gat](https://github.com/LynnColeArt/gat) · [gpm](https://github.com/LynnColeArt/gpm) · [ImageGrabber](https://github.com/LynnColeArt/ImageGrabber) · [insensitive-claude](https://github.com/LynnColeArt/insensitive-claude)
+code-generation | [invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go)
+code-migration | [ziggify](https://github.com/LynnColeArt/ziggify)
+code-quality | [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer)
+codegen | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+codegenerator | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+coding-agents | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+collaboration | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+compiler | [gwbc](https://github.com/LynnColeArt/gwbc) · [ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-)
+compute | [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+cpp | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [libforward](https://github.com/LynnColeArt/libforward)
+credential-management | [squidkeys](https://github.com/LynnColeArt/squidkeys)
+crud | [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) · [schema-baron](https://github.com/LynnColeArt/schema-baron)
+csharp | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
+cuda | [guda](https://github.com/LynnColeArt/guda)
+culture | [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse)
+
+## D
+
+GitHub topic | Projects
+--- | ---
+data-modelling | [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator)
+depth-estimation | [relief](https://github.com/LynnColeArt/relief)
+developer-tools | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+discord | [busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued)
+distributed-systems | [gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development)
+docker | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+document-ingestion | [busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) (Discontinued)
+dsl | [Crunchy](https://github.com/LynnColeArt/Crunchy)
+
+## E
+
+GitHub topic | Projects
+--- | ---
+embedded-database | [ShovelerDB](https://github.com/LynnColeArt/ShovelerDB)
+embedding | [Monocle](https://github.com/LynnColeArt/Monocle)
+emoji | [emoji-encoder](https://github.com/LynnColeArt/emoji-encoder)
+emulation | [flocigo](https://github.com/LynnColeArt/flocigo)
+esolang | [Intercal4](https://github.com/LynnColeArt/Intercal4)
+ethical-ai | [Crunchy](https://github.com/LynnColeArt/Crunchy)
+experimental-design | [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+
+## F
+
+GitHub topic | Projects
+--- | ---
+fann | [gofann](https://github.com/LynnColeArt/gofann)
+film-emulation | [imposter](https://github.com/LynnColeArt/imposter)
+film-production | [screenwriter](https://github.com/LynnColeArt/screenwriter)
+formbuilder | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+fortran | [Frumpy](https://github.com/LynnColeArt/Frumpy) · [glamin](https://github.com/LynnColeArt/glamin) · [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Mizu](https://github.com/LynnColeArt/Mizu) · [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+fortran90 | [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+full-stack | [PEE](https://github.com/LynnColeArt/PEE)
+
+## G
+
+GitHub topic | Projects
+--- | ---
+gemm | [gemm-related](https://github.com/LynnColeArt/gemm-related)
+gemma | [invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go)
+generative-art | [Paneful](https://github.com/LynnColeArt/Paneful)
+git | [gat](https://github.com/LynnColeArt/gat) · [gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development) · [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development) · [workbox](https://github.com/LynnColeArt/workbox) (Very incomplete)
+github-killer | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+glitch-art | [NoiseBender](https://github.com/LynnColeArt/NoiseBender)
+go | [AdequateGalleryGenerator](https://github.com/LynnColeArt/AdequateGalleryGenerator) · [better-cal](https://github.com/LynnColeArt/better-cal) · [darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) · [flocigo](https://github.com/LynnColeArt/flocigo) · [gat](https://github.com/LynnColeArt/gat) · [gofann](https://github.com/LynnColeArt/gofann) · [gpm](https://github.com/LynnColeArt/gpm) · [Inkbite](https://github.com/LynnColeArt/Inkbite) · [invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) · [Kilo-SDK](https://github.com/LynnColeArt/Kilo-SDK) · [mini-blusky](https://github.com/LynnColeArt/mini-blusky) · [Phlame](https://github.com/LynnColeArt/Phlame) · [socialgnn](https://github.com/LynnColeArt/socialgnn) · [spindle](https://github.com/LynnColeArt/spindle) · [squidkeys](https://github.com/LynnColeArt/squidkeys) · [Thimble](https://github.com/LynnColeArt/Thimble) · [transcriber](https://github.com/LynnColeArt/transcriber) · [wordling](https://github.com/LynnColeArt/wordling)
+godot | [libforward](https://github.com/LynnColeArt/libforward)
+graph-neural-networks | [socialgnn](https://github.com/LynnColeArt/socialgnn)
+graphics-tablet | [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet)
+gtk3 | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer)
+gw-basic | [gwbc](https://github.com/LynnColeArt/gwbc)
+
+## H
+
+GitHub topic | Projects
+--- | ---
+hdrp | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
+heic | [openheic](https://github.com/LynnColeArt/openheic)
+heif | [openheic](https://github.com/LynnColeArt/openheic)
+history | [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse)
+homebrew | [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools)
+homebrew-cask | [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools)
+hooks | [captainhook](https://github.com/LynnColeArt/captainhook) · [spindle](https://github.com/LynnColeArt/spindle) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
+html | [emoji-encoder](https://github.com/LynnColeArt/emoji-encoder) · [noai](https://github.com/LynnColeArt/noai)
+hubnot | [workbox](https://github.com/LynnColeArt/workbox) (Very incomplete)
+
+## I
+
+GitHub topic | Projects
+--- | ---
+image-gallery | [AdequateGalleryGenerator](https://github.com/LynnColeArt/AdequateGalleryGenerator)
+image-processing | [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) · [imposter](https://github.com/LynnColeArt/imposter)
+images | [ImageGrabber](https://github.com/LynnColeArt/ImageGrabber)
+inference | [guda](https://github.com/LynnColeArt/guda) · [Mizu](https://github.com/LynnColeArt/Mizu) · [sdzig](https://github.com/LynnColeArt/sdzig) · [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+installer | [busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued)
+integration-testing | [region127](https://github.com/LynnColeArt/region127)
+intercal | [Intercal4](https://github.com/LynnColeArt/Intercal4)
+invoicing | [invoice-manager](https://github.com/LynnColeArt/invoice-manager)
+
+## J
+
+GitHub topic | Projects
+--- | ---
+java | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+javascript | [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) · [Screenship](https://github.com/LynnColeArt/Screenship)
+jqwiq | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+junit5 | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+
+## K
+
+GitHub topic | Projects
+--- | ---
+karma | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+krita | [krita-brushes](https://github.com/LynnColeArt/krita-brushes)
+
+## L
+
+GitHub topic | Projects
+--- | ---
+libreoffice | [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet)
+linux | [pontificate](https://github.com/LynnColeArt/pontificate) · [stickman](https://github.com/LynnColeArt/stickman) · [voice-changer](https://github.com/LynnColeArt/voice-changer)
+llama-cpp | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1)
+llm | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Monocle](https://github.com/LynnColeArt/Monocle)
+llm-inference | [guda](https://github.com/LynnColeArt/guda)
+local-development | [flocigo](https://github.com/LynnColeArt/flocigo) · [region127](https://github.com/LynnColeArt/region127)
+
+## M
+
+GitHub topic | Projects
+--- | ---
+macos | [stickman](https://github.com/LynnColeArt/stickman)
+markdown | [agent-notebook](https://github.com/LynnColeArt/agent-notebook) · [Inkbite](https://github.com/LynnColeArt/Inkbite)
+mathematics | [school-calc](https://github.com/LynnColeArt/school-calc)
+mcp | [schema-baron](https://github.com/LynnColeArt/schema-baron) · [squidkeys](https://github.com/LynnColeArt/squidkeys) · [stickman](https://github.com/LynnColeArt/stickman) · [workbox](https://github.com/LynnColeArt/workbox) (Very incomplete)
+mesh-networks | [sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished)
+microsoft-teams | [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued)
+migration-tool | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+multidimensional-arrays | [Frumpy](https://github.com/LynnColeArt/Frumpy)
+music-theory | [Crunchy](https://github.com/LynnColeArt/Crunchy)
+
+## N
+
+GitHub topic | Projects
+--- | ---
+neural-networks | [gofann](https://github.com/LynnColeArt/gofann)
+nextjs | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+numerical-computing | [Frumpy](https://github.com/LynnColeArt/Frumpy)
+nunjucks | [lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website)
+
+## O
+
+GitHub topic | Projects
+--- | ---
+ocr | [Inkbite](https://github.com/LynnColeArt/Inkbite)
+open-source | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+openai | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+openai-api | [captainhook](https://github.com/LynnColeArt/captainhook)
+opencl | [sdzig](https://github.com/LynnColeArt/sdzig)
+openclaw | [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) · [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued)
+
+## P
+
+GitHub topic | Projects
+--- | ---
+package-manager | [gpm](https://github.com/LynnColeArt/gpm)
+pen-pressure | [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet)
+personal-website | [lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website)
+pg-vector | [Monocle](https://github.com/LynnColeArt/Monocle)
+php | [agent-notebook](https://github.com/LynnColeArt/agent-notebook) · [ImageGrabber](https://github.com/LynnColeArt/ImageGrabber) · [purple-php](https://github.com/LynnColeArt/purple-php) · [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock)
+pipewire | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer)
+plugins | [spindle](https://github.com/LynnColeArt/spindle) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
+programming-language | [glamin](https://github.com/LynnColeArt/glamin) · [Phlame](https://github.com/LynnColeArt/Phlame)
+project-management | [busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued) · [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+project-repository | [hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development)
+property-based-testing | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+python | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) · [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) · [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) · [busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) · [busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued) · [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued) · [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued) · [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued) · [captainhook](https://github.com/LynnColeArt/captainhook) · [krita-brushes](https://github.com/LynnColeArt/krita-brushes) · [noai](https://github.com/LynnColeArt/noai) · [NoiseBender](https://github.com/LynnColeArt/NoiseBender) · [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) · [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) · [Paneful](https://github.com/LynnColeArt/Paneful) · [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
+
+## Q
+
+GitHub topic | Projects
+--- | ---
+qt | [pontificate](https://github.com/LynnColeArt/pontificate)
+query-builder | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+qwen | [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet)
+qwen3 | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+
+## R
+
+GitHub topic | Projects
+--- | ---
+rad | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+react | [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test)
+recommendation-system | [socialgnn](https://github.com/LynnColeArt/socialgnn)
+rendering | [libforward](https://github.com/LynnColeArt/libforward)
+reports | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+reproducibility | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox)
+research | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1)
+ruby | [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) · [ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-)
+
+## S
+
+GitHub topic | Projects
+--- | ---
+satire | [noai](https://github.com/LynnColeArt/noai)
+scheduling | [better-cal](https://github.com/LynnColeArt/better-cal)
+schemadesign | [schema-baron](https://github.com/LynnColeArt/schema-baron)
+screen-capture | [Screenship](https://github.com/LynnColeArt/Screenship)
+screenwriting | [screenwriter](https://github.com/LynnColeArt/screenwriter)
+scripting-language | [shorthand](https://github.com/LynnColeArt/shorthand)
+sdk | [purple-php](https://github.com/LynnColeArt/purple-php) · [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock)
+self-improvement | [darwin-go-del](https://github.com/LynnColeArt/darwin-go-del)
+shell | [busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) (Discontinued)
+social-justice | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+software-security | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+software-testing | [ziggify](https://github.com/LynnColeArt/ziggify)
+speech-synthesis | [motion-maker](https://github.com/LynnColeArt/motion-maker)
+speech-to-text | [transcriber](https://github.com/LynnColeArt/transcriber)
+sql | [ShovelerDB](https://github.com/LynnColeArt/ShovelerDB)
+sqlite | [agent-notebook](https://github.com/LynnColeArt/agent-notebook) · [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) · [schema-baron](https://github.com/LynnColeArt/schema-baron)
+stable-diffusion | [NoiseBender](https://github.com/LynnColeArt/NoiseBender) · [sdzig](https://github.com/LynnColeArt/sdzig)
+static-analysis | [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer)
+static-site-generator | [AdequateGalleryGenerator](https://github.com/LynnColeArt/AdequateGalleryGenerator)
+steganography | [emoji-encoder](https://github.com/LynnColeArt/emoji-encoder)
+supply-chain-security | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+surface-reconstruction | [relief](https://github.com/LynnColeArt/relief)
+surrealism | [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse)
+
+## T
+
+GitHub topic | Projects
+--- | ---
+talking-avatar | [motion-maker](https://github.com/LynnColeArt/motion-maker)
+telegram | [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued)
+test-automation | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
+test-project | [InsideRS](https://github.com/LynnColeArt/InsideRS)
+texture-painting | [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting)
+tool-use | [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
+transcription | [transcriber](https://github.com/LynnColeArt/transcriber)
+transpiler | [Crunchy](https://github.com/LynnColeArt/Crunchy)
+typescript | [imposter](https://github.com/LynnColeArt/imposter) · [InsideRS](https://github.com/LynnColeArt/InsideRS) · [motion-maker](https://github.com/LynnColeArt/motion-maker) · [schema-baron](https://github.com/LynnColeArt/schema-baron) · [school-calc](https://github.com/LynnColeArt/school-calc) · [workbox](https://github.com/LynnColeArt/workbox) (Very incomplete)
+typography | [invoice-manager](https://github.com/LynnColeArt/invoice-manager)
+
+## U
+
+GitHub topic | Projects
+--- | ---
+unity | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
+
+## V
+
+GitHub topic | Projects
+--- | ---
+vector | [Monocle](https://github.com/LynnColeArt/Monocle)
+vector-database | [ShovelerDB](https://github.com/LynnColeArt/ShovelerDB)
+vector-search | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1)
+vector-space | [glamin](https://github.com/LynnColeArt/glamin)
+vectorization | [trace-it](https://github.com/LynnColeArt/trace-it)
+video-editing | [pontificate](https://github.com/LynnColeArt/pontificate)
+visualization | [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued)
+voice-changer | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) · [voice-changer](https://github.com/LynnColeArt/voice-changer)
+vrm | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
+
+## W
+
+GitHub topic | Projects
+--- | ---
+web-development | [shorthand](https://github.com/LynnColeArt/shorthand)
+web-ui | [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued)
+word-processor | [wordling](https://github.com/LynnColeArt/wordling)
+wordperfect | [wordling](https://github.com/LynnColeArt/wordling)
+
+## Z
+
+GitHub topic | Projects
+--- | ---
+zig | [gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development) · [gwbc](https://github.com/LynnColeArt/gwbc) · [invoice-manager](https://github.com/LynnColeArt/invoice-manager) · [openheic](https://github.com/LynnColeArt/openheic) · [pontificate](https://github.com/LynnColeArt/pontificate) · [region127](https://github.com/LynnColeArt/region127) · [relief](https://github.com/LynnColeArt/relief) · [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet) · [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting) · [screenwriter](https://github.com/LynnColeArt/screenwriter) · [sdzig](https://github.com/LynnColeArt/sdzig) · [shorthand](https://github.com/LynnColeArt/shorthand) · [ShovelerDB](https://github.com/LynnColeArt/ShovelerDB) · [trace-it](https://github.com/LynnColeArt/trace-it) · [ziggify](https://github.com/LynnColeArt/ziggify)

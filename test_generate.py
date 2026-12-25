@@ -5,7 +5,7 @@ from generate import render
 
 def project(name, **flags):
     return dict(name=name, html_url=f"https://github.com/LynnColeArt/{name}",
-                description="A | B", topics=[], language=None,
+                description="A | B", topics=flags.pop("topics", []), language=None,
                 **{"fork": False, "archived": False, **flags})
 
 
@@ -14,13 +14,24 @@ class CatalogTests(unittest.TestCase):
 
     def test_new_projects_and_archived_forks(self):
         repos = [project("known"), project("new"), project("old", fork=True, archived=True)]
-        text = render(repos, self.config)
+        text = render(repos, self.config)["CATALOG.md"]
         self.assertIn("## Needs classification\n", text)
         self.assertIn("[new]", text.split("## Needs classification")[1].split("## Archived")[0])
         self.assertNotIn("## Forks", text)
         self.assertIn("[old]", text.split("## Archived")[1])
         self.assertEqual(text.count(r"A \| B"), 3)
-        self.assertEqual(text, render(repos[::-1], self.config))
+        self.assertEqual(render(repos, self.config), render(repos[::-1], self.config))
+
+    def test_topics_and_status_survive_refresh(self):
+        config = {"sections": {"Discontinued projects": ["old"]},
+                  "status": {"new": "Unfinished"}, "summaries": {}}
+        pages = render([project("old", topics=["git"]), project("new", topics=["git"])], config)
+        self.assertNotIn("[old]", pages["README.md"])
+        for filename, text in pages.items():
+            self.assertIn("(Unfinished)", text)
+            if filename != "README.md":
+                self.assertIn("(Discontinued)", text)
+        self.assertEqual(pages["TOPICS.md"].count("git | "), 1)
 
     def test_invalid_inventory(self):
         for repos in ([], [project("x"), project("x")]):

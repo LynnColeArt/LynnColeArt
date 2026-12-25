@@ -26,8 +26,13 @@ def cell(value):
     return re.sub(r"([\\|`*_[\]~])", r"\\\1", plain)
 
 
-def render(repos, config):
-    sections = config["sections"]
+BASE = f"https://github.com/{OWNER}/{OWNER}/blob/main"
+
+
+def classify(repos, sections):
+    if not repos or len({r["name"] for r in repos}) != len(repos):
+        raise ValueError("Empty inventory or duplicate results from GitHub")
+
     index = {}
     for section, names in sections.items():
         for name in names:
@@ -36,39 +41,94 @@ def render(repos, config):
             index[name] = section
 
     groups = {key: [] for key in [*sections, "Needs classification", "Forks", "Archived"]}
-    for repo in sorted(repos, key=lambda r: r["name"].casefold()):
-        name = repo["name"]
-        group = index.get(name, "Needs classification")
-        if repo["archived"]:
+    for r in repos:
+        group = index.get(r["name"], "Needs classification")
+        if r["archived"]:
             group = "Archived"
-        elif repo["fork"]:
+        elif r["fork"]:
             group = "Forks"
-        groups[group].append(repo)
+        groups[group].append(r)
+    return {title: rows for title, rows in groups.items() if rows}
 
-    if not repos or len({r["name"] for r in repos}) != len(repos):
-        raise ValueError("Empty inventory or duplicate results from GitHub")
 
-    lines = ["# Public project catalog", "",
-             f"[Profile](https://github.com/{OWNER}) · {len(repos)} repositories excluding the profile itself.",
-             "Archived forks appear under Archived. Language is GitHub’s primary language.", ""]
-    for title, rows in groups.items():
-        if rows:
-            anchor = title.lower().replace(" ", "-").replace(",", "")
-            lines.append(f"- [{title}](#{anchor}) ({len(rows)})")
-    for title, rows in groups.items():
-        if not rows:
-            continue
-        lines.extend(["", f"## {title}", "", "Project | Language | Description | Topics",
-                      "--- | --- | --- | ---"])
-        for r in rows:
-            name = r["name"]
-            summary = config["summaries"].get(name) or r["description"] or "—"
-            topics = ", ".join(sorted(r["topics"])) or "—"
-            lines.append(f"[{name}]({r['html_url']}) | {r['language'] or '—'} | {cell(summary)} | {topics}")
+def anchor(title):
+    return title.lower().replace(" ", "-").replace(",", "")
+
+
+def alphabetical(title, column, entries):
+    buckets = {}
+    for key in sorted(entries, key=str.casefold):
+        initial = key[0].upper()
+        letter = initial if initial.isalpha() else "Numbers"
+        buckets.setdefault(letter, []).append(entries[key])
+    lines = [f"# {title}", "", f"[Project guide](https://github.com/{OWNER}) · "
+             f"[Full catalog]({BASE}/CATALOG.md)", "",
+             " · ".join(f"[{k}](#{anchor(k)})" for k in buckets)]
+    for letter, rows in buckets.items():
+        lines.extend(["", f"## {letter}", "", column, "--- | ---", *rows])
     return "\n".join(lines) + "\n"
+
+
+def render(repos, config):
+    repos = sorted(repos, key=lambda r: r["name"].casefold())
+    groups = classify(repos, config["sections"])
+    sections = {r["name"]: title for title, rows in groups.items() for r in rows}
+    status = dict(config.get("status", {}))
+    for r in repos:
+        if r["archived"]:
+            status[r["name"]] = "Archived"
+        elif sections[r["name"]] == "Discontinued projects":
+            status[r["name"]] = "Discontinued"
+        elif r["fork"]:
+            status[r["name"]] = "Fork"
+
+    def link(r):
+        name = r["name"]
+        note = f" ({status[name]})" if name in status else ""
+        return f"[{name}]({r['html_url']}){note}"
+
+    def summary(r):
+        return cell(config["summaries"].get(r["name"]) or r["description"] or "—")
+
+    topics = {}
+    projects = {}
+    for r in repos:
+        projects[r["name"]] = f"{link(r)} | {summary(r)}"
+        for topic in sorted(r["topics"]):
+            topics.setdefault(topic, []).append(link(r))
+
+    nav = (f"[Projects A–Z]({BASE}/PROJECTS.md) · [Topics A–Z]({BASE}/TOPICS.md) · "
+           f"[Full catalog]({BASE}/CATALOG.md)")
+    profile = ["# Lynn Cole · Project index", "", nav, "",
+               "Subject | Repositories", "--- | ---"]
+    catalog = ["# Public project catalog", "", nav, "",
+               f"{len(repos)} public repositories excluding this index. "
+               "Language is GitHub’s primary language.", ""]
+    for title, rows in groups.items():
+        slug = anchor(title)
+        catalog.append(f"- [{title}](#{slug}) ({len(rows)})")
+        if title in ("Discontinued projects", "Forks", "Archived"):
+            continue
+        profile.append(f"[{title}]({BASE}/CATALOG.md#{slug}) | " + " · ".join(map(link, rows)))
+    profile.extend(["", " · ".join(f"[{t} ({len(groups[t])})]({BASE}/CATALOG.md#{anchor(t)})"
+                                  for t in ("Discontinued projects", "Forks", "Archived") if t in groups)])
+    for title, rows in groups.items():
+        catalog.extend(["", f"## {title}", "", "Project | Language | Description | Topics",
+                        "--- | --- | --- | ---"])
+        for r in rows:
+            tags = ", ".join(sorted(r["topics"])) or "—"
+            catalog.append(f"{link(r)} | {r['language'] or '—'} | {summary(r)} | {tags}")
+
+    return {
+        "README.md": "\n".join(profile).rstrip() + "\n",
+        "CATALOG.md": "\n".join(catalog) + "\n",
+        "PROJECTS.md": alphabetical("Projects A–Z", "Project | Description", projects),
+        "TOPICS.md": alphabetical("Topics A–Z", "GitHub topic | Projects",
+                                  {tag: tag + " | " + " · ".join(links) for tag, links in topics.items()}),
+    }
 
 
 if __name__ == "__main__":
     config = tomllib.loads((ROOT / "catalog.toml").read_text())
-    catalog = render(inventory(), config)
-    (ROOT / "CATALOG.md").write_text(catalog)
+    for filename, content in render(inventory(), config).items():
+        (ROOT / filename).write_text(content)

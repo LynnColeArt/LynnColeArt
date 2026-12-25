@@ -1,7 +1,8 @@
 # Public project catalog
 
-[Profile](https://github.com/LynnColeArt) · 121 repositories excluding the profile itself.
-Archived forks appear under Archived. Language is GitHub’s primary language.
+[Projects A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/PROJECTS.md) · [Topics A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/TOPICS.md) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
+
+121 public repositories excluding this index. Language is GitHub’s primary language.
 
 - [Graphics and imaging](#graphics-and-imaging) (15)
 - [Film, audio and capture](#film-audio-and-capture) (8)
@@ -11,7 +12,7 @@ Archived forks appear under Archived. Language is GitHub’s primary language.
 - [Git and local infrastructure](#git-and-local-infrastructure) (7)
 - [Data and developer tools](#data-and-developer-tools) (10)
 - [Agents and memory](#agents-and-memory) (6)
-- [Busy38](#busy38) (9)
+- [Discontinued projects](#discontinued-projects) (9)
 - [Applications and publishing](#applications-and-publishing) (7)
 - [Experiments and curiosities](#experiments-and-curiosities) (4)
 - [Forks](#forks) (25)
@@ -75,7 +76,7 @@ Project | Language | Description | Topics
 [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere) | Python | A fully dockerized, dynamic OpenAI compatible Qwen3 distribution with basic tool use, designed for easy setup | ai, chat, chatbot, docker, openai, qwen3, tool-use
 [sdzig](https://github.com/LynnColeArt/sdzig) | Zig | Stable Diffusion 1.5 inference in Zig with CPU and optional OpenCL acceleration | inference, opencl, stable-diffusion, zig
 [socialgnn](https://github.com/LynnColeArt/socialgnn) | Go | Hybrid Graph Neural Network (60% learned, 40% heuristic) for production social media ranking with authority multipliers, spam detection, and real-time training. | go, graph-neural-networks, recommendation-system
-[sporkle](https://github.com/LynnColeArt/sporkle) | Fortran | Democratizing AI compute through heterogeneous device orchestration | ai, ai-research, compute, experimental-design, fortran, fortran90, inference, mesh-networks
+[sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished) | Fortran | Experiment in coordinating computation across heterogeneous devices. | ai, ai-research, compute, experimental-design, fortran, fortran90, inference, mesh-networks
 
 ## Research and benchmarks
 
@@ -94,11 +95,11 @@ Project | Language | Description | Topics
 --- | --- | --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Go | Client-side Go port of Floci AWS emulator: S3, SQS, DynamoDB. No Docker, no JVM. Function-by-function, Floci as wire oracle. | aws, emulation, go, local-development
 [gat](https://github.com/LynnColeArt/gat) | Go | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts. | cli, git, go
-[gittorrent](https://github.com/LynnColeArt/gittorrent) | Zig | Distributed headless Git protocol | distributed-systems, git, zig
+[gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development) | Zig | Distributed headless Git protocol | distributed-systems, git, zig
 [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew casks from Lynn Cole Art | homebrew, homebrew-cask, ruby
-[hubnot](https://github.com/LynnColeArt/hubnot) | Go | Repository-native distributed collaboration built on Git | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
+[hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development) | Go | Repository-native distributed collaboration built on Git | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
 [region127](https://github.com/LynnColeArt/region127) | Zig | We have AWS at home. Eight AWS-compatible services on 127.0.0.1, available as a single Zig binary or an embeddable library. | aws, aws-emulator, integration-testing, local-development, zig
-[workbox](https://github.com/LynnColeArt/workbox) | TypeScript | A local browser and MCP workspace for Git and Hubnot projects | git, hubnot, mcp, typescript
+[workbox](https://github.com/LynnColeArt/workbox) (Very incomplete) | TypeScript | Early prototype of a browser and MCP workspace for Git and Hubnot. | git, hubnot, mcp, typescript
 
 ## Data and developer tools
 
@@ -126,19 +127,19 @@ Project | Language | Description | Topics
 [squidkeys](https://github.com/LynnColeArt/squidkeys) | Go | Encrypted credential vault for agents and developer tools, with local MCP and scoped HTTP access. | credential-management, go, mcp
 [Thimble](https://github.com/LynnColeArt/Thimble) | Go | A foundational card based memory system for older Woven/Busy class AI agent systems. | agent-memory, ai-agents, go
 
-## Busy38
+## Discontinued projects
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[busy-bridge](https://github.com/LynnColeArt/busy-bridge) | Python | The busy bridge. Allows any skill based agent system to use Busy tooling and services. | ai-agents, busy38, python
-[busy-installer](https://github.com/LynnColeArt/busy-installer) | Python | Busy installer orchestration utility | busy38, installer, python
-[busy38-discord](https://github.com/LynnColeArt/busy38-discord) | Python | A reference implementation of Discord for agents, written as a plugin for Busy38 Release Candidate D | ai-agents, discord, project-management
-[busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) | Shell | Busy38 doc-ingest plugin utilities | busy38, document-ingestion, shell
-[busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) | Python | Busy38 management web UI for operational control | busy38, python, web-ui
-[Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) | Python | Microsoft Teams integration for Busy38 AI orchestrator | busy38, microsoft-teams, python
-[busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) | Python | Busy38 Telegram integration toolkit | busy38, python, telegram
-[openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | browser-automation, busy38, openclaw, python
-[openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) | Python | OpenClaw Canvas component ported for Busy38 - visual presentation layer for agent workflows | busy38, openclaw, python, visualization
+[busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) | Python | The busy bridge. Allows any skill based agent system to use Busy tooling and services. | ai-agents, busy38, python
+[busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued) | Python | Busy installer orchestration utility | busy38, installer, python
+[busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued) | Python | Historical plugin source for the discontinued Busy38 project. | ai-agents, discord, project-management
+[busy38-doc-ingest](https://github.com/LynnColeArt/busy38-doc-ingest) (Discontinued) | Shell | Busy38 doc-ingest plugin utilities | busy38, document-ingestion, shell
+[busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued) | Python | Busy38 management web UI for operational control | busy38, python, web-ui
+[Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued) | Python | Microsoft Teams integration for Busy38 AI orchestrator | busy38, microsoft-teams, python
+[busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued) | Python | Busy38 Telegram integration toolkit | busy38, python, telegram
+[openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | browser-automation, busy38, openclaw, python
+[openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) | Python | OpenClaw Canvas component ported for Busy38 - visual presentation layer for agent workflows | busy38, openclaw, python, visualization
 
 ## Applications and publishing
 
@@ -165,40 +166,40 @@ Project | Language | Description | Topics
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[BlankPresetsForUnivrm](https://github.com/LynnColeArt/BlankPresetsForUnivrm) | — | Blank presets for Univrm | —
-[cal.diy-security-check](https://github.com/LynnColeArt/cal.diy-security-check) | — | Doing a security scan on on cal | —
-[cc3-blendshape-renamer](https://github.com/LynnColeArt/cc3-blendshape-renamer) | Python | Renames our arkit blendshapes for unity apps | —
-[ComfyUI-DiffusionGemma](https://github.com/LynnColeArt/ComfyUI-DiffusionGemma) | — | DiffusionGemma node pack for ComfyUI, built on MCP backbone for fully-agentic consumption — discrete diffusion text generation with per-step canvas snapshots, commit heatmaps, and structured trace data. Watch meaning crystallize out of noise. | —
-[craftyworks](https://github.com/LynnColeArt/craftyworks) | — | PhotoCraft: An open-source photo editor written from scratch in pure Rust | —
-[deepseek-harness](https://github.com/LynnColeArt/deepseek-harness) | — | DeepSeek Harness: Everything is a Plugin. | —
-[droidclaw-fork](https://github.com/LynnColeArt/droidclaw-fork) | — | turn old phones into ai agents - give it a goal in plain english. it reads the screen, thinks about what to do, taps and types via adb, and repeats until the job is done. | —
-[FramePicker](https://github.com/LynnColeArt/FramePicker) | PHP | Plucks keyframes from images sequences at standard intervals and drops them into a directory | —
-[gonum](https://github.com/LynnColeArt/gonum) | Go | A Gonum fork that makes minor but strategic changes to enhance performance and inference. | —
-[gorest-2d-animation-spritesheet-generator](https://github.com/LynnColeArt/gorest-2d-animation-spritesheet-generator) | — | Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. | —
-[halupedia](https://github.com/LynnColeArt/halupedia) | — | Encyclopedia that hallucinates articles on the fly | —
-[hyprstream-polite-fork](https://github.com/LynnColeArt/hyprstream-polite-fork) | — | This is a polite fork of hyprstream/hyprstream for experimental runtime research. Changes will be proposed upstream where applicable. | —
-[jqwik](https://github.com/LynnColeArt/jqwik) | Java | Property-Based Testing on the JUnit Platform without the malware | ai-agents, ai-friendly, coding-agents, developer-tools, java, jqwiq, junit5, karma, open-source, property-based-testing, social-justice, software-security, supply-chain-security, test-automation
-[LatentMAS](https://github.com/LynnColeArt/LatentMAS) | — | \[ICML 2026 Spotlight\] Latent Collaboration in Multi-Agent Systems | —
-[llxprt-code](https://github.com/LynnColeArt/llxprt-code) | TypeScript | An open-source multi-provider (including local) fork of gemini-cli. Use whatever LLM you want to code in your terminal. | —
-[MiniMax-H3-DGX-Spark](https://github.com/LynnColeArt/MiniMax-H3-DGX-Spark) | — | Measured SM121 compatibility recipe for MiniMax H3 FL2VA on one NVIDIA DGX Spark with vLLM-Omni and online FP8. | —
-[nanoclaw](https://github.com/LynnColeArt/nanoclaw) | TypeScript | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK | —
-[odysseus](https://github.com/LynnColeArt/odysseus) | — | Self-hosted AI workspace. | —
-[openshot-qt-with-hacks](https://github.com/LynnColeArt/openshot-qt-with-hacks) | Python | OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world. | —
-[spec-kitty](https://github.com/LynnColeArt/spec-kitty) | — | Spec-Driven Development for serious software developers. Spec Coding with with Claude, Cursor, Gemini, Codex. Kanban dashboard, git worktrees, auto-merge and more. | —
-[spec-kitty-mcp](https://github.com/LynnColeArt/spec-kitty-mcp) | — | A standalone Zig MCP server for Spec Kitty's supported orchestrator API | —
-[underfit](https://github.com/LynnColeArt/underfit) | — | Stable Audio LoRA Trainer of salty goodness | —
-[vllm-omni](https://github.com/LynnColeArt/vllm-omni) | Python | A framework for efficient model inference with omni-modality models | —
-[void-redux](https://github.com/LynnColeArt/void-redux) | — | A fork of void editor, where I am going to fix key pieces of it. | —
-[watermarks-remover](https://github.com/LynnColeArt/watermarks-remover) | — | A privacy-first app that strips AI watermarks from content you own. | —
+[BlankPresetsForUnivrm](https://github.com/LynnColeArt/BlankPresetsForUnivrm) (Fork) | — | Blank presets for Univrm | —
+[cal.diy-security-check](https://github.com/LynnColeArt/cal.diy-security-check) (Fork) | — | Doing a security scan on on cal | —
+[cc3-blendshape-renamer](https://github.com/LynnColeArt/cc3-blendshape-renamer) (Fork) | Python | Renames our arkit blendshapes for unity apps | —
+[ComfyUI-DiffusionGemma](https://github.com/LynnColeArt/ComfyUI-DiffusionGemma) (Fork) | — | DiffusionGemma node pack for ComfyUI, built on MCP backbone for fully-agentic consumption — discrete diffusion text generation with per-step canvas snapshots, commit heatmaps, and structured trace data. Watch meaning crystallize out of noise. | —
+[craftyworks](https://github.com/LynnColeArt/craftyworks) (Fork) | — | PhotoCraft: An open-source photo editor written from scratch in pure Rust | —
+[deepseek-harness](https://github.com/LynnColeArt/deepseek-harness) (Fork) | — | DeepSeek Harness: Everything is a Plugin. | —
+[droidclaw-fork](https://github.com/LynnColeArt/droidclaw-fork) (Fork) | — | turn old phones into ai agents - give it a goal in plain english. it reads the screen, thinks about what to do, taps and types via adb, and repeats until the job is done. | —
+[FramePicker](https://github.com/LynnColeArt/FramePicker) (Fork) | PHP | Plucks keyframes from images sequences at standard intervals and drops them into a directory | —
+[gonum](https://github.com/LynnColeArt/gonum) (Fork) | Go | A Gonum fork that makes minor but strategic changes to enhance performance and inference. | —
+[gorest-2d-animation-spritesheet-generator](https://github.com/LynnColeArt/gorest-2d-animation-spritesheet-generator) (Fork) | — | Codex-assisted local 2D animation spritesheet generator and scene compositing workspace. | —
+[halupedia](https://github.com/LynnColeArt/halupedia) (Fork) | — | Encyclopedia that hallucinates articles on the fly | —
+[hyprstream-polite-fork](https://github.com/LynnColeArt/hyprstream-polite-fork) (Fork) | — | This is a polite fork of hyprstream/hyprstream for experimental runtime research. Changes will be proposed upstream where applicable. | —
+[jqwik](https://github.com/LynnColeArt/jqwik) (Fork) | Java | Property-Based Testing on the JUnit Platform without the malware | ai-agents, ai-friendly, coding-agents, developer-tools, java, jqwiq, junit5, karma, open-source, property-based-testing, social-justice, software-security, supply-chain-security, test-automation
+[LatentMAS](https://github.com/LynnColeArt/LatentMAS) (Fork) | — | \[ICML 2026 Spotlight\] Latent Collaboration in Multi-Agent Systems | —
+[llxprt-code](https://github.com/LynnColeArt/llxprt-code) (Fork) | TypeScript | An open-source multi-provider (including local) fork of gemini-cli. Use whatever LLM you want to code in your terminal. | —
+[MiniMax-H3-DGX-Spark](https://github.com/LynnColeArt/MiniMax-H3-DGX-Spark) (Fork) | — | Measured SM121 compatibility recipe for MiniMax H3 FL2VA on one NVIDIA DGX Spark with vLLM-Omni and online FP8. | —
+[nanoclaw](https://github.com/LynnColeArt/nanoclaw) (Fork) | TypeScript | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK | —
+[odysseus](https://github.com/LynnColeArt/odysseus) (Fork) | — | Self-hosted AI workspace. | —
+[openshot-qt-with-hacks](https://github.com/LynnColeArt/openshot-qt-with-hacks) (Fork) | Python | OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world. | —
+[spec-kitty](https://github.com/LynnColeArt/spec-kitty) (Fork) | — | Spec-Driven Development for serious software developers. Spec Coding with with Claude, Cursor, Gemini, Codex. Kanban dashboard, git worktrees, auto-merge and more. | —
+[spec-kitty-mcp](https://github.com/LynnColeArt/spec-kitty-mcp) (Fork) | — | A standalone Zig MCP server for Spec Kitty's supported orchestrator API | —
+[underfit](https://github.com/LynnColeArt/underfit) (Fork) | — | Stable Audio LoRA Trainer of salty goodness | —
+[vllm-omni](https://github.com/LynnColeArt/vllm-omni) (Fork) | Python | A framework for efficient model inference with omni-modality models | —
+[void-redux](https://github.com/LynnColeArt/void-redux) (Fork) | — | A fork of void editor, where I am going to fix key pieces of it. | —
+[watermarks-remover](https://github.com/LynnColeArt/watermarks-remover) (Fork) | — | A privacy-first app that strips AI watermarks from content you own. | —
 
 ## Archived
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[10x](https://github.com/LynnColeArt/10x) | Python | A research project around training schemes and performance improvement | —
-[Drawpile](https://github.com/LynnColeArt/Drawpile) | — | A collaborative drawing program | —
-[perturbation-recall](https://github.com/LynnColeArt/perturbation-recall) | Python | Retrospective perturbation inference in original and abliterated Qwen: transcript, retained inference state, and described-event controls. | —
-[Quackcess](https://github.com/LynnColeArt/Quackcess) | Go | A database ui for Duckdb projects. | —
-[quickie-video](https://github.com/LynnColeArt/quickie-video) | Python | Tabbed Sana and CogVideoX playground | —
-[shmoosh](https://github.com/LynnColeArt/shmoosh) | Python | Trajectory-aware attention compression for diffusion models. | —
-[SquidKeys-python](https://github.com/LynnColeArt/SquidKeys-python) | Python | A key store MCP system for your personal agents. | —
+[10x](https://github.com/LynnColeArt/10x) (Archived) | Python | A research project around training schemes and performance improvement | —
+[Drawpile](https://github.com/LynnColeArt/Drawpile) (Archived) | — | A collaborative drawing program | —
+[perturbation-recall](https://github.com/LynnColeArt/perturbation-recall) (Archived) | Python | Retrospective perturbation inference in original and abliterated Qwen: transcript, retained inference state, and described-event controls. | —
+[Quackcess](https://github.com/LynnColeArt/Quackcess) (Archived) | Go | A database ui for Duckdb projects. | —
+[quickie-video](https://github.com/LynnColeArt/quickie-video) (Archived) | Python | Tabbed Sana and CogVideoX playground | —
+[shmoosh](https://github.com/LynnColeArt/shmoosh) (Archived) | Python | Trajectory-aware attention compression for diffusion models. | —
+[SquidKeys-python](https://github.com/LynnColeArt/SquidKeys-python) (Archived) | Python | A key store MCP system for your personal agents. | —

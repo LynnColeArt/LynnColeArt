@@ -1,4 +1,7 @@
 [summaries]
+busy38-discord = "Historical plugin source for the discontinued Busy38 project."
+workbox = "Early prototype of a browser and MCP workspace for Git and Hubnot."
+sporkle = "Experiment in coordinating computation across heterogeneous devices."
 Crunchy = "Translate between music notation formats."
 Intercal4 = "An esolang where PLEASE requires THANKYOU and I/O requires paperwork."
 Monocle = "HTTP service for generating text and image embeddings."
@@ -98,7 +101,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "mini-blusky",
     "insensitive-claude",
 ]
-"Busy38" = [
+"Discontinued projects" = [
     "busy-installer",
     "busy38-management-ui",
     "openclaw-browser-for-busy38",
@@ -124,3 +127,9 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "InsideRS",
     "emoji-encoder",
 ]
+
+[status]
+hubnot = "Being replaced by HAV Protocol, still in development"
+gittorrent = "Being replaced by HAV Protocol, still in development"
+workbox = "Very incomplete"
+sporkle = "Unfinished"
