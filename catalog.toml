@@ -52,7 +52,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "gwbc" = "Compiles a subset of line-numbered GW-BASIC through Zig to standalone Linux x86-64 executables."
 "halupedia" = "Generates fictional encyclopedia entries on demand as readers follow links between articles."
 "hamster-dance-auditions-test" = "Generated test application for managing audition records with React, Express and SQLite."
-"homebrew-tools" = "Distributes Homebrew packages, including a source build of Region 127 and its offline snapshot importer."
+"homebrew-tools" = "Homebrew formulae compile Stick Man and Region 127 locally from source on macOS. Region 127 also builds from source on Linux."
 "hubnot" = "Stores signed collaboration records in Git references so that repository remotes transport discussions, policies and review evidence alongside code."
 "hyprstream-polite-fork" = "Combines model inference and low-rank adaptation with Git-based model versioning in Rust."
 "ImageGrabber" = "Samples a specified fraction of an image collection at random and copies the selected files to a separate directory."

@@ -91,7 +91,7 @@ Project | Description
 --- | ---
 [halupedia](https://github.com/LynnColeArt/halupedia) (Fork) | Generates fictional encyclopedia entries on demand as readers follow links between articles.
 [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | Generated test application for managing audition records with React, Express and SQLite.
-[homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Distributes Homebrew packages, including a source build of Region 127 and its offline snapshot importer.
+[homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Homebrew formulae compile Stick Man and Region 127 locally from source on macOS. Region 127 also builds from source on Linux.
 [hubnot](https://github.com/LynnColeArt/hubnot) (HAV Protocol is the intended successor and remains under development) | Stores signed collaboration records in Git references so that repository remotes transport discussions, policies and review evidence alongside code.
 [hyprstream-polite-fork](https://github.com/LynnColeArt/hyprstream-polite-fork) (Fork) | Combines model inference and low-rank adaptation with Git-based model versioning in Rust.
 
