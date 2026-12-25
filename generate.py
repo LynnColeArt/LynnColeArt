@@ -61,7 +61,7 @@ def alphabetical(title, column, entries):
         initial = key[0].upper()
         letter = initial if initial.isalpha() else "Numbers"
         buckets.setdefault(letter, []).append(entries[key])
-    lines = [f"# {title}", "", f"[Project guide](https://github.com/{OWNER}) · "
+    lines = [f"# {title}", "", f"[Subject index](https://github.com/{OWNER}) · "
              f"[Full catalog]({BASE}/CATALOG.md)", "",
              " · ".join(f"[{k}](#{anchor(k)})" for k in buckets)]
     for letter, rows in buckets.items():
@@ -99,8 +99,14 @@ def render(repos, config):
 
     nav = (f"[Projects A–Z]({BASE}/PROJECTS.md) · [Topics A–Z]({BASE}/TOPICS.md) · "
            f"[Full catalog]({BASE}/CATALOG.md)")
-    profile = ["# Lynn Cole · Project index", "", nav, "",
-               "Subject | Repositories", "--- | ---"]
+    profile = [
+        "# Lynn Cole", "",
+        config.get("introduction", "").strip(), "",
+        "## Index of public repositories", "", nav, "",
+        "The subject index assigns each repository to one principal area. "
+        "The topic index lists repositories under their assigned GitHub topics.", "",
+        "Subject | Scope | Repositories", "--- | --- | ---:",
+    ]
     catalog = ["# Public project catalog", "", nav, "",
                f"{len(repos)} public repositories excluding this index. "
                "Language is GitHub’s primary language.", ""]
@@ -109,9 +115,12 @@ def render(repos, config):
         catalog.append(f"- [{title}](#{slug}) ({len(rows)})")
         if title in ("Discontinued projects", "Forks", "Archived"):
             continue
-        profile.append(f"[{title}]({BASE}/CATALOG.md#{slug}) | " + " · ".join(map(link, rows)))
+        scope = config.get("scope", {}).get(title, "Pending editorial review")
+        profile.append(f"[{title}]({BASE}/CATALOG.md#{slug}) | {cell(scope)} | {len(rows)}")
     profile.extend(["", " · ".join(f"[{t} ({len(groups[t])})]({BASE}/CATALOG.md#{anchor(t)})"
                                   for t in ("Discontinued projects", "Forks", "Archived") if t in groups)])
+    if config.get("notes"):
+        profile.extend(["", "## Project status", "", config["notes"].strip()])
     for title, rows in groups.items():
         catalog.extend(["", f"## {title}", "", "Project | Language | Description | Topics",
                         "--- | --- | --- | ---"])

@@ -27,11 +27,18 @@ class CatalogTests(unittest.TestCase):
                   "status": {"new": "Unfinished"}, "summaries": {}}
         pages = render([project("old", topics=["git"]), project("new", topics=["git"])], config)
         self.assertNotIn("[old]", pages["README.md"])
-        for filename, text in pages.items():
-            self.assertIn("(Unfinished)", text)
-            if filename != "README.md":
-                self.assertIn("(Discontinued)", text)
+        for filename in ("PROJECTS.md", "TOPICS.md", "CATALOG.md"):
+            self.assertIn("(Unfinished)", pages[filename])
+            self.assertIn("(Discontinued)", pages[filename])
         self.assertEqual(pages["TOPICS.md"].count("git | "), 1)
+
+    def test_profile_editorial_content(self):
+        config = dict(self.config, introduction="Research scope", notes="Status update",
+                      scope={"Tools": "Software engineering"})
+        profile = render([project("known")], config)["README.md"]
+        self.assertIn("Research scope", profile)
+        self.assertIn("Status update", profile)
+        self.assertIn("CATALOG.md#tools) | Software engineering | 1", profile)
 
     def test_invalid_inventory(self):
         for repos in ([], [project("x"), project("x")]):

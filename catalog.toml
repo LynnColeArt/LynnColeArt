@@ -1,9 +1,34 @@
+introduction = """
+I am a computer scientist with an engineering focus. My work spans numerical computing, programming languages, computer graphics and distributed systems.
+
+Two projects illustrate how I use controlled comparisons. In [Relief](https://github.com/LynnColeArt/relief/blob/main/docs/recoverability-atlas.md), I vary the spatial frequency of a sinusoidal surface to measure how reliably different estimators recover its shape from a single simulated exposure. In [Ziggify](https://github.com/LynnColeArt/ziggify), I compare the observed behavior of a port with recordings from the original program. Agreement on the recorded cases alone cannot establish equivalence for all inputs.
+"""
+
+notes = """
+HAV Protocol is under development as the intended successor to Hubnot and GitTorrent. Workbox remains at an early stage of implementation. Sporkle is an incomplete experiment in distributing computation across heterogeneous devices. Development of Busy38 has ended.
+"""
+
 [summaries]
+stickman = "3D modeling and animation system based on branching structures and keyframe animation."
+Screenship = "Screen capture extension for Chrome."
+schema-baron = "Visual construction of SQLite applications with TypeScript code generation."
+hubnot = "Distributed collaboration using Git repositories as a shared data store."
+gittorrent = "Distributed protocol for headless Git operations."
+AsciiArtConverter = "Conversion of raster images to character representations."
+Paneful = "Experimental utilities for image synthesis."
+NoiseBender = "Experiments with perturbations in Stable Diffusion image generation."
+guda = "CPU implementation of CUDA-compatible linear algebra operations."
+noai = "Transformation of HTML text while preserving document structure."
+hamster-dance-auditions-test = "Test application for persistent data operations in React and SQLite."
+InsideRS = "Application test repository."
+school-calc = "Calculator for secondary mathematics."
+The-Claudinator = "Chromium extension for exporting and archiving Claude conversations."
+invoice-manager-go = "Code generation experiment using Gemma 4 and an invoice management task."
 busy38-discord = "Historical plugin source for the discontinued Busy38 project."
-workbox = "Early prototype of a browser and MCP workspace for Git and Hubnot."
+workbox = "Browser and MCP workspace for Git and Hubnot."
 sporkle = "Experiment in coordinating computation across heterogeneous devices."
 Crunchy = "Translate between music notation formats."
-Intercal4 = "An esolang where PLEASE requires THANKYOU and I/O requires paperwork."
+Intercal4 = "Experimental language that encodes administrative procedures as syntactic constraints."
 Monocle = "HTTP service for generating text and image embeddings."
 AI-Maintainability-Analyzer = "Assess Python and configuration complexity for AI-assisted maintenance."
 gpm = "Manage Go packages, scripts, workspaces and binary installations."
@@ -16,7 +41,7 @@ agent-notebook = "Markdown notebook with a PHP and SQLite API for agents."
 gemm-related = "Placeholder for matrix multiplication kernel experiments."
 
 [sections]
-"Graphics and imaging" = [
+"Computer graphics and image processing" = [
     "trace-it",
     "relief",
     "openheic",
@@ -33,7 +58,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "Paneful",
     "ExquisiteCorpse",
 ]
-"Film, audio and capture" = [
+"Audio and video processing" = [
     "screenwriter",
     "pontificate",
     "motion-maker",
@@ -43,7 +68,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "saccharin-voice-changer",
     "Crunchy",
 ]
-"Languages and compilers" = [
+"Programming languages and compilers" = [
     "glamin",
     "Phlame",
     "gwbc",
@@ -64,7 +89,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "gofann",
     "gemm-related",
 ]
-"Research and benchmarks" = [
+"Experimental studies and benchmarks" = [
     "ai-hotbox",
     "glamin-experiment-1",
     "darwin-go-del",
@@ -72,7 +97,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "qwen-in-a-spreadsheet",
     "invoice-manager-go",
 ]
-"Git and local infrastructure" = [
+"Version control and infrastructure" = [
     "hubnot",
     "gittorrent",
     "workbox",
@@ -81,7 +106,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "flocigo",
     "homebrew-tools",
 ]
-"Data and developer tools" = [
+"Data management and software engineering" = [
     "ShovelerDB",
     "schema-baron",
     "Inkbite",
@@ -93,7 +118,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "purple-php",
     "purple-php-provider-bedrock",
 ]
-"Agents and memory" = [
+"Agent architectures and memory" = [
     "squidkeys",
     "Kilo-SDK",
     "Thimble",
@@ -112,7 +137,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "openclaw-canvas-for-busy38",
     "Busy38-Teams",
 ]
-"Applications and publishing" = [
+"Application software and publishing" = [
     "wordling",
     "invoice-manager",
     "AdequateGalleryGenerator",
@@ -121,7 +146,7 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
     "lynncoleart-website",
     "The-Claudinator",
 ]
-"Experiments and curiosities" = [
+"Exploratory implementations" = [
     "hamster-dance-auditions-test",
     "noai",
     "InsideRS",
@@ -129,7 +154,19 @@ gemm-related = "Placeholder for matrix multiplication kernel experiments."
 ]
 
 [status]
-hubnot = "Being replaced by HAV Protocol, still in development"
-gittorrent = "Being replaced by HAV Protocol, still in development"
-workbox = "Very incomplete"
-sporkle = "Unfinished"
+hubnot = "HAV Protocol is the intended successor and remains under development"
+gittorrent = "HAV Protocol is the intended successor and remains under development"
+workbox = "Early prototype"
+sporkle = "Incomplete"
+
+[scope]
+"Computer graphics and image processing" = "Surface reconstruction, vectorization, texture painting and animation"
+"Audio and video processing" = "Speech transcription, voice transformation, screen capture and video editing"
+"Programming languages and compilers" = "Language design, compilation and behavioral comparison of implementations"
+"Numerical computing and machine learning" = "Array operations, linear algebra, heterogeneous computation and model inference"
+"Experimental studies and benchmarks" = "Reproducibility, associative memory and evaluation of coding agents"
+"Version control and infrastructure" = "Distributed Git protocols, repository collaboration and local service emulation"
+"Data management and software engineering" = "Embedded databases, document conversion, package management and static analysis"
+"Agent architectures and memory" = "Persistent state, memory organization and access to external services"
+"Application software and publishing" = "Word processing, document production and web publishing"
+"Exploratory implementations" = "Text encoding, document transformation and application test cases"

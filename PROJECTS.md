@@ -1,6 +1,6 @@
 # Projects A–Z
 
-[Project guide](https://github.com/LynnColeArt) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
+[Subject index](https://github.com/LynnColeArt) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
 
 [Numbers](#numbers) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [Z](#z)
 
@@ -18,7 +18,7 @@ Project | Description
 [agent-notebook](https://github.com/LynnColeArt/agent-notebook) | Markdown notebook with a PHP and SQLite API for agents.
 [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Independent peer review of terrafying/ai-torture-chamber: reasoning, reproducibility, and activation steering experiments with bodily controls.
 [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) | Assess Python and configuration complexity for AI-assisted maintenance.
-[AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Takes your happy little rasterized images and turns them into spectacular pieces of ascii artwork
+[AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Conversion of raster images to character representations.
 
 ## B
 
@@ -75,14 +75,14 @@ Project | Description
 --- | ---
 [gat](https://github.com/LynnColeArt/gat) | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts.
 [gemm-related](https://github.com/LynnColeArt/gemm-related) | Placeholder for matrix multiplication kernel experiments.
-[gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development) | Distributed headless Git protocol
+[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Distributed protocol for headless Git operations.
 [glamin](https://github.com/LynnColeArt/glamin) | Glamin, an async-first AI native programming language for vector space
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | Research prototype for executable associative memory inside transformer inference
 [gofann](https://github.com/LynnColeArt/gofann) | Gofann is a port, and possibly, later, a reimagining of the fann library, implemented in go.
 [gonum](https://github.com/LynnColeArt/gonum) (Fork) | A Gonum fork that makes minor but strategic changes to enhance performance and inference.
 [gorest-2d-animation-spritesheet-generator](https://github.com/LynnColeArt/gorest-2d-animation-spritesheet-generator) (Fork) | Codex-assisted local 2D animation spritesheet generator and scene compositing workspace.
 [gpm](https://github.com/LynnColeArt/gpm) | Manage Go packages, scripts, workspaces and binary installations.
-[guda](https://github.com/LynnColeArt/guda) | A High-Performance CPU-Based CUDA-Compatible Linear Algebra Library
+[guda](https://github.com/LynnColeArt/guda) | CPU implementation of CUDA-compatible linear algebra operations.
 [gwbc](https://github.com/LynnColeArt/gwbc) | A native GW-BASIC compiler written in Zig, checked against the original with Ziggify
 
 ## H
@@ -90,9 +90,9 @@ Project | Description
 Project | Description
 --- | ---
 [halupedia](https://github.com/LynnColeArt/halupedia) (Fork) | Encyclopedia that hallucinates articles on the fly
-[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | Hamster Dance Auditions — fleet mission: React CRUD + sqlite (built by Fleet Kitty, 2026-11-09)
+[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | Test application for persistent data operations in React and SQLite.
 [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Homebrew casks from Lynn Cole Art
-[hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development) | Repository-native distributed collaboration built on Git
+[hubnot](https://github.com/LynnColeArt/hubnot) (HAV Protocol is the intended successor and remains under development) | Distributed collaboration using Git repositories as a shared data store.
 [hyprstream-polite-fork](https://github.com/LynnColeArt/hyprstream-polite-fork) (Fork) | This is a polite fork of hyprstream/hyprstream for experimental runtime research. Changes will be proposed upstream where applicable.
 
 ## I
@@ -103,10 +103,10 @@ Project | Description
 [imposter](https://github.com/LynnColeArt/imposter) | Local-first film chemistry and print emulation studio for digital images.
 [Inkbite](https://github.com/LynnColeArt/Inkbite) | A go native library for converting documents to markdown. Includes OCR
 [insensitive-claude](https://github.com/LynnColeArt/insensitive-claude) | Advanced terminal agent for disciplined software tasks, tool routing, and refusal-aware execution.
-[InsideRS](https://github.com/LynnColeArt/InsideRS) | A test repo
-[Intercal4](https://github.com/LynnColeArt/Intercal4) | An esolang where PLEASE requires THANKYOU and I/O requires paperwork.
+[InsideRS](https://github.com/LynnColeArt/InsideRS) | Application test repository.
+[Intercal4](https://github.com/LynnColeArt/Intercal4) | Experimental language that encodes administrative procedures as syntactic constraints.
 [invoice-manager](https://github.com/LynnColeArt/invoice-manager) | A typographically correct invoice management system for creating beautiful invoices.
-[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | A code generation test using Gemma4 31b with the claude harness
+[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Code generation experiment using Gemma 4 and an invoice management task.
 
 ## J
 
@@ -146,8 +146,8 @@ Project | Description
 Project | Description
 --- | ---
 [nanoclaw](https://github.com/LynnColeArt/nanoclaw) (Fork) | A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK
-[noai](https://github.com/LynnColeArt/noai) | Protect your voice. Remove your words. A satirical, structure-preserving HTML garbler with unnecessarily serious engineering.
-[NoiseBender](https://github.com/LynnColeArt/NoiseBender) | Noise Bender is going to be a set of utilities to intentionally break and confuse Stable Diffusion for artistic and educational purposes (not an art "protector")
+[noai](https://github.com/LynnColeArt/noai) | Transformation of HTML text while preserving document structure.
+[NoiseBender](https://github.com/LynnColeArt/NoiseBender) | Experiments with perturbations in Stable Diffusion image generation.
 
 ## O
 
@@ -163,7 +163,7 @@ Project | Description
 
 Project | Description
 --- | ---
-[Paneful](https://github.com/LynnColeArt/Paneful) | Paneful is a set of tools and utilities for making weirder ai art
+[Paneful](https://github.com/LynnColeArt/Paneful) | Experimental utilities for image synthesis.
 [PEE](https://github.com/LynnColeArt/PEE) | A benchmark for evaluating enterprise-shaped full-stack construction, workflow coherence, durable state, and QA recovery in autonomous coding agents.
 [perturbation-recall](https://github.com/LynnColeArt/perturbation-recall) (Archived) | Retrospective perturbation inference in original and abliterated Qwen: transcript, retained inference state, and described-event controls.
 [Phlame](https://github.com/LynnColeArt/Phlame) | Program Hierarchy and Learned Associative Memory: a PHP-descended language exploring frozen learned application execution with exact semantic boundaries.
@@ -193,11 +193,11 @@ Project | Description
 Project | Description
 --- | ---
 [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) | Native Linux GTK3 and PipeWire voice changer
-[schema-baron](https://github.com/LynnColeArt/schema-baron) | Open-source visual SQLite app builder that generates TypeScript apps you can run yourself.
-[school-calc](https://github.com/LynnColeArt/school-calc) | Calculator app for parents, so they can help their teenagers with math homework.
+[schema-baron](https://github.com/LynnColeArt/schema-baron) | Visual construction of SQLite applications with TypeScript code generation.
+[school-calc](https://github.com/LynnColeArt/school-calc) | Calculator for secondary mathematics.
 [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet) | Tablet pressure curves for drawing applications.
 [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting) | Libraries for painting and rendering textures on 3D surfaces.
-[Screenship](https://github.com/LynnColeArt/Screenship) | An actually free screen capture plugin for Chrome
+[Screenship](https://github.com/LynnColeArt/Screenship) | Screen capture extension for Chrome.
 [screenwriter](https://github.com/LynnColeArt/screenwriter) | Organize screenplay data for AI-assisted film production.
 [sdzig](https://github.com/LynnColeArt/sdzig) | Stable Diffusion 1.5 inference in Zig with CPU and optional OpenCL acceleration
 [shmoosh](https://github.com/LynnColeArt/shmoosh) (Archived) | Trajectory-aware attention compression for diffusion models.
@@ -208,16 +208,16 @@ Project | Description
 [spec-kitty-mcp](https://github.com/LynnColeArt/spec-kitty-mcp) (Fork) | A standalone Zig MCP server for Spec Kitty's supported orchestrator API
 [spindle](https://github.com/LynnColeArt/spindle) | A type-safe, high-performance hook system for Go, inspired by WordPress's plugin architecture.
 [spindle-python](https://github.com/LynnColeArt/spindle-python) | A python port of the Spindle library for Go
-[sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished) | Experiment in coordinating computation across heterogeneous devices.
+[sporkle](https://github.com/LynnColeArt/sporkle) (Incomplete) | Experiment in coordinating computation across heterogeneous devices.
 [squidkeys](https://github.com/LynnColeArt/squidkeys) | Encrypted credential vault for agents and developer tools, with local MCP and scoped HTTP access.
 [SquidKeys-python](https://github.com/LynnColeArt/SquidKeys-python) (Archived) | A key store MCP system for your personal agents.
-[stickman](https://github.com/LynnColeArt/stickman) | Lightweight, open-source 3D modeling and animation studio. Draw with branches, animate with keyframes, collaborate with AI agents, and export to Blender.
+[stickman](https://github.com/LynnColeArt/stickman) | 3D modeling and animation system based on branching structures and keyframe animation.
 
 ## T
 
 Project | Description
 --- | ---
-[The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | A simple Chromium plugin for downloading and archiving your Anthropic AI chats with Claude 3 models
+[The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | Chromium extension for exporting and archiving Claude conversations.
 [Thimble](https://github.com/LynnColeArt/Thimble) | A foundational card based memory system for older Woven/Busy class AI agent systems.
 [trace-it](https://github.com/LynnColeArt/trace-it) | Deterministic, depth-aware bitmap tracing into editable vector layers without machine learning
 [transcriber](https://github.com/LynnColeArt/transcriber) | Transcriber is a simple multi-speaker speech to text app that I use to transcribe meetings, mostly.
@@ -242,7 +242,7 @@ Project | Description
 --- | ---
 [watermarks-remover](https://github.com/LynnColeArt/watermarks-remover) (Fork) | A privacy-first app that strips AI watermarks from content you own.
 [wordling](https://github.com/LynnColeArt/wordling) | Faithful WordPerfect 5.1 for DOS reimplementation for Linux in Go and Bubble Tea. Apache-2.0.
-[workbox](https://github.com/LynnColeArt/workbox) (Very incomplete) | Early prototype of a browser and MCP workspace for Git and Hubnot.
+[workbox](https://github.com/LynnColeArt/workbox) (Early prototype) | Browser and MCP workspace for Git and Hubnot.
 
 ## Z
 

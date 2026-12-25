@@ -4,41 +4,41 @@
 
 121 public repositories excluding this index. Language is GitHub’s primary language.
 
-- [Graphics and imaging](#graphics-and-imaging) (15)
-- [Film, audio and capture](#film-audio-and-capture) (8)
-- [Languages and compilers](#languages-and-compilers) (7)
+- [Computer graphics and image processing](#computer-graphics-and-image-processing) (15)
+- [Audio and video processing](#audio-and-video-processing) (8)
+- [Programming languages and compilers](#programming-languages-and-compilers) (7)
 - [Numerical computing and machine learning](#numerical-computing-and-machine-learning) (10)
-- [Research and benchmarks](#research-and-benchmarks) (6)
-- [Git and local infrastructure](#git-and-local-infrastructure) (7)
-- [Data and developer tools](#data-and-developer-tools) (10)
-- [Agents and memory](#agents-and-memory) (6)
+- [Experimental studies and benchmarks](#experimental-studies-and-benchmarks) (6)
+- [Version control and infrastructure](#version-control-and-infrastructure) (7)
+- [Data management and software engineering](#data-management-and-software-engineering) (10)
+- [Agent architectures and memory](#agent-architectures-and-memory) (6)
 - [Discontinued projects](#discontinued-projects) (9)
-- [Applications and publishing](#applications-and-publishing) (7)
-- [Experiments and curiosities](#experiments-and-curiosities) (4)
+- [Application software and publishing](#application-software-and-publishing) (7)
+- [Exploratory implementations](#exploratory-implementations) (4)
 - [Forks](#forks) (25)
 - [Archived](#archived) (7)
 
-## Graphics and imaging
+## Computer graphics and image processing
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
-[AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Python | Takes your happy little rasterized images and turns them into spectacular pieces of ascii artwork | ascii-art, image-processing, python
+[AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Python | Conversion of raster images to character representations. | ascii-art, image-processing, python
 [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse) | Go | A duo of scripts written in python and golang to help facilitate playing the historical exquisite corpse art game, but with digital art! | art, culture, history, surrealism
 [ImageGrabber](https://github.com/LynnColeArt/ImageGrabber) | PHP | A simple php based shell script to randomly select images and put them in a folder | cli, images, php
 [imposter](https://github.com/LynnColeArt/imposter) | TypeScript | Local-first film chemistry and print emulation studio for digital images. | film-emulation, image-processing, typescript
 [krita-brushes](https://github.com/LynnColeArt/krita-brushes) | Python | Makeup Atelier, an 11-brush Krita pack for textured makeup and portrait painting. | brushes, krita, python
 [libforward](https://github.com/LynnColeArt/libforward) | C++ | Standalone Godot Forward+ renderer extraction with a Zig-friendly C ABI | cpp, godot, rendering
 [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity) | C# | Material Switcher automates the process of moving materials between cc4 characters and vrm models for HDRP | csharp, hdrp, unity, vrm
-[NoiseBender](https://github.com/LynnColeArt/NoiseBender) | Python | Noise Bender is going to be a set of utilities to intentionally break and confuse Stable Diffusion for artistic and educational purposes (not an art "protector") | glitch-art, python, stable-diffusion
+[NoiseBender](https://github.com/LynnColeArt/NoiseBender) | Python | Experiments with perturbations in Stable Diffusion image generation. | glitch-art, python, stable-diffusion
 [openheic](https://github.com/LynnColeArt/openheic) | Zig | Native Zig library for HEIC still images, starting with HEIF container parsing | heic, heif, zig
-[Paneful](https://github.com/LynnColeArt/Paneful) | Python | Paneful is a set of tools and utilities for making weirder ai art | ai-art, generative-art, python
+[Paneful](https://github.com/LynnColeArt/Paneful) | Python | Experimental utilities for image synthesis. | ai-art, generative-art, python
 [relief](https://github.com/LynnColeArt/relief) | Zig | Training-free single-image surface reconstruction and depth refinement in Zig. Research and mathematical specification. | depth-estimation, surface-reconstruction, zig
 [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet) | Zig | Tablet pressure curves for drawing applications. | graphics-tablet, pen-pressure, zig
 [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting) | Zig | Libraries for painting and rendering textures on 3D surfaces. | 3d-graphics, texture-painting, zig
-[stickman](https://github.com/LynnColeArt/stickman) | Zig | Lightweight, open-source 3D modeling and animation studio. Draw with branches, animate with keyframes, collaborate with AI agents, and export to Blender. | 3d, 3d-modeling, 3d-modeling-software, 3d-modeling-tools, agents, animation, linux, macos, mcp
+[stickman](https://github.com/LynnColeArt/stickman) | Zig | 3D modeling and animation system based on branching structures and keyframe animation. | 3d, 3d-modeling, 3d-modeling-software, 3d-modeling-tools, agents, animation, linux, macos, mcp
 [trace-it](https://github.com/LynnColeArt/trace-it) | Zig | Deterministic, depth-aware bitmap tracing into editable vector layers without machine learning | bitmap-tracing, vectorization, zig
 
-## Film, audio and capture
+## Audio and video processing
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
@@ -46,18 +46,18 @@ Project | Language | Description | Topics
 [motion-maker](https://github.com/LynnColeArt/motion-maker) | TypeScript | An experimental talking avatar builder with voice generation. | speech-synthesis, talking-avatar, typescript
 [pontificate](https://github.com/LynnColeArt/pontificate) | Zig | Linux-first video editor with a Zig core and Qt desktop shell | linux, qt, video-editing, zig
 [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) | C | Native Linux GTK3 and PipeWire voice changer | c, gtk3, pipewire, voice-changer
-[Screenship](https://github.com/LynnColeArt/Screenship) | JavaScript | An actually free screen capture plugin for Chrome | chrome-extension, javascript, screen-capture
+[Screenship](https://github.com/LynnColeArt/Screenship) | JavaScript | Screen capture extension for Chrome. | chrome-extension, javascript, screen-capture
 [screenwriter](https://github.com/LynnColeArt/screenwriter) | Zig | Organize screenplay data for AI-assisted film production. | film-production, screenwriting, zig
 [transcriber](https://github.com/LynnColeArt/transcriber) | Go | Transcriber is a simple multi-speaker speech to text app that I use to transcribe meetings, mostly. | go, speech-to-text, transcription
 [voice-changer](https://github.com/LynnColeArt/voice-changer) | — | Native linux app to create a voice changing virtual mic. | linux, voice-changer
 
-## Languages and compilers
+## Programming languages and compilers
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [glamin](https://github.com/LynnColeArt/glamin) | Fortran | Glamin, an async-first AI native programming language for vector space | fortran, programming-language, vector-space
 [gwbc](https://github.com/LynnColeArt/gwbc) | Zig | A native GW-BASIC compiler written in Zig, checked against the original with Ziggify | compiler, gw-basic, zig
-[Intercal4](https://github.com/LynnColeArt/Intercal4) | — | An esolang where PLEASE requires THANKYOU and I/O requires paperwork. | esolang, intercal
+[Intercal4](https://github.com/LynnColeArt/Intercal4) | — | Experimental language that encodes administrative procedures as syntactic constraints. | esolang, intercal
 [Phlame](https://github.com/LynnColeArt/Phlame) | Go | Program Hierarchy and Learned Associative Memory: a PHP-descended language exploring frozen learned application execution with exact semantic boundaries. | associative-memory, go, programming-language
 [ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | — | This is a project to create a native high performance Ruby compiler. | compiler, ruby
 [shorthand](https://github.com/LynnColeArt/shorthand) | Zig | ShortHand revival experiment in Zig | scripting-language, web-development, zig
@@ -70,38 +70,38 @@ Project | Language | Description | Topics
 [Frumpy](https://github.com/LynnColeArt/Frumpy) | Fortran | A Fortran 2018 NumPy-compatible array engine. | fortran, multidimensional-arrays, numerical-computing
 [gemm-related](https://github.com/LynnColeArt/gemm-related) | — | Placeholder for matrix multiplication kernel experiments. | gemm
 [gofann](https://github.com/LynnColeArt/gofann) | Go | Gofann is a port, and possibly, later, a reimagining of the fann library, implemented in go. | fann, go, neural-networks
-[guda](https://github.com/LynnColeArt/guda) | Go | A High-Performance CPU-Based CUDA-Compatible Linear Algebra Library | ai, blas, cuda, inference, llm-inference
+[guda](https://github.com/LynnColeArt/guda) | Go | CPU implementation of CUDA-compatible linear algebra operations. | ai, blas, cuda, inference, llm-inference
 [Mizu](https://github.com/LynnColeArt/Mizu) | Fortran | Work in progress inference layer optimized for small agent systems | ai-agents, fortran, inference
 [Monocle](https://github.com/LynnColeArt/Monocle) | Python | HTTP service for generating text and image embeddings. | agents, ai, embedding, llm, pg-vector, vector
 [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere) | Python | A fully dockerized, dynamic OpenAI compatible Qwen3 distribution with basic tool use, designed for easy setup | ai, chat, chatbot, docker, openai, qwen3, tool-use
 [sdzig](https://github.com/LynnColeArt/sdzig) | Zig | Stable Diffusion 1.5 inference in Zig with CPU and optional OpenCL acceleration | inference, opencl, stable-diffusion, zig
 [socialgnn](https://github.com/LynnColeArt/socialgnn) | Go | Hybrid Graph Neural Network (60% learned, 40% heuristic) for production social media ranking with authority multipliers, spam detection, and real-time training. | go, graph-neural-networks, recommendation-system
-[sporkle](https://github.com/LynnColeArt/sporkle) (Unfinished) | Fortran | Experiment in coordinating computation across heterogeneous devices. | ai, ai-research, compute, experimental-design, fortran, fortran90, inference, mesh-networks
+[sporkle](https://github.com/LynnColeArt/sporkle) (Incomplete) | Fortran | Experiment in coordinating computation across heterogeneous devices. | ai, ai-research, compute, experimental-design, fortran, fortran90, inference, mesh-networks
 
-## Research and benchmarks
+## Experimental studies and benchmarks
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Python | Independent peer review of terrafying/ai-torture-chamber: reasoning, reproducibility, and activation steering experiments with bodily controls. | activation-steering, python, reproducibility
 [darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) | Go | A golang port of the darwin godel experiment. | ai-agents, go, self-improvement
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | C++ | Research prototype for executable associative memory inside transformer inference | artificial-intelligence, associative-memory, cpp, fortran, llama-cpp, llm, research, vector-search
-[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Go | A code generation test using Gemma4 31b with the claude harness | code-generation, gemma, go
+[invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Go | Code generation experiment using Gemma 4 and an invoice management task. | code-generation, gemma, go
 [PEE](https://github.com/LynnColeArt/PEE) | — | A benchmark for evaluating enterprise-shaped full-stack construction, workflow coherence, durable state, and QA recovery in autonomous coding agents. | benchmark, full-stack
 [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) | Python | A 541 MiB LibreOffice workbook that stores all the weights of Qwen 3.5 0.8B in 31,280 cells. | libreoffice, python, qwen
 
-## Git and local infrastructure
+## Version control and infrastructure
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Go | Client-side Go port of Floci AWS emulator: S3, SQS, DynamoDB. No Docker, no JVM. Function-by-function, Floci as wire oracle. | aws, emulation, go, local-development
 [gat](https://github.com/LynnColeArt/gat) | Go | Gat (pronounced "got") is a command line tool written in Go for managing multiple git user accounts. | cli, git, go
-[gittorrent](https://github.com/LynnColeArt/gittorrent) (Being replaced by HAV Protocol, still in development) | Zig | Distributed headless Git protocol | distributed-systems, git, zig
+[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Zig | Distributed protocol for headless Git operations. | distributed-systems, git, zig
 [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew casks from Lynn Cole Art | homebrew, homebrew-cask, ruby
-[hubnot](https://github.com/LynnColeArt/hubnot) (Being replaced by HAV Protocol, still in development) | Go | Repository-native distributed collaboration built on Git | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
+[hubnot](https://github.com/LynnColeArt/hubnot) (HAV Protocol is the intended successor and remains under development) | Go | Distributed collaboration using Git repositories as a shared data store. | agent-memory, agentic-ai, agentic-workflow, collaboration, git, github-killer, migration-tool, project-management, project-repository
 [region127](https://github.com/LynnColeArt/region127) | Zig | We have AWS at home. Eight AWS-compatible services on 127.0.0.1, available as a single Zig binary or an embeddable library. | aws, aws-emulator, integration-testing, local-development, zig
-[workbox](https://github.com/LynnColeArt/workbox) (Very incomplete) | TypeScript | Early prototype of a browser and MCP workspace for Git and Hubnot. | git, hubnot, mcp, typescript
+[workbox](https://github.com/LynnColeArt/workbox) (Early prototype) | TypeScript | Browser and MCP workspace for Git and Hubnot. | git, hubnot, mcp, typescript
 
-## Data and developer tools
+## Data management and software engineering
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
@@ -111,12 +111,12 @@ Project | Language | Description | Topics
 [Inkbite](https://github.com/LynnColeArt/Inkbite) | Go | A go native library for converting documents to markdown. Includes OCR | go, markdown, ocr
 [purple-php](https://github.com/LynnColeArt/purple-php) | PHP | Enterprise AI modernization SDK for PHP applications | artificial-intelligence, php, sdk
 [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock) | PHP | Optional AWS Bedrock provider adapter for Purple PHP. | amazon-bedrock, php, sdk
-[schema-baron](https://github.com/LynnColeArt/schema-baron) | TypeScript | Open-source visual SQLite app builder that generates TypeScript apps you can run yourself. | aicode, codegen, codegenerator, crud, formbuilder, mcp, nextjs, query-builder, rad, reports, schemadesign, sqlite, typescript
+[schema-baron](https://github.com/LynnColeArt/schema-baron) | TypeScript | Visual construction of SQLite applications with TypeScript code generation. | aicode, codegen, codegenerator, crud, formbuilder, mcp, nextjs, query-builder, rad, reports, schemadesign, sqlite, typescript
 [ShovelerDB](https://github.com/LynnColeArt/ShovelerDB) | Zig | Zig-native embedded SQL/vector database for agent memory systems | embedded-database, sql, vector-database, zig
 [spindle](https://github.com/LynnColeArt/spindle) | Go | A type-safe, high-performance hook system for Go, inspired by WordPress's plugin architecture. | go, hooks, plugins
 [spindle-python](https://github.com/LynnColeArt/spindle-python) | Python | A python port of the Spindle library for Go | hooks, plugins, python
 
-## Agents and memory
+## Agent architectures and memory
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
@@ -141,7 +141,7 @@ Project | Language | Description | Topics
 [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) | Python | OpenClaw browser component ported for Busy38 with security-first architecture and plugin integration | browser-automation, busy38, openclaw, python
 [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) | Python | OpenClaw Canvas component ported for Busy38 - visual presentation layer for agent workflows | busy38, openclaw, python, visualization
 
-## Applications and publishing
+## Application software and publishing
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
@@ -149,18 +149,18 @@ Project | Language | Description | Topics
 [better-cal](https://github.com/LynnColeArt/better-cal) | Go | API contracts and test fixtures for a Cal.diy replacement. | api-contracts, go, scheduling
 [invoice-manager](https://github.com/LynnColeArt/invoice-manager) | Zig | A typographically correct invoice management system for creating beautiful invoices. | invoicing, typography, zig
 [lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website) | Nunjucks | The repo for my personal website. | nunjucks, personal-website
-[school-calc](https://github.com/LynnColeArt/school-calc) | TypeScript | Calculator app for parents, so they can help their teenagers with math homework. | calculator, mathematics, typescript
-[The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | JavaScript | A simple Chromium plugin for downloading and archiving your Anthropic AI chats with Claude 3 models | ai, ai-training, backup-utility, data-modelling
+[school-calc](https://github.com/LynnColeArt/school-calc) | TypeScript | Calculator for secondary mathematics. | calculator, mathematics, typescript
+[The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | JavaScript | Chromium extension for exporting and archiving Claude conversations. | ai, ai-training, backup-utility, data-modelling
 [wordling](https://github.com/LynnColeArt/wordling) | Python | Faithful WordPerfect 5.1 for DOS reimplementation for Linux in Go and Bubble Tea. Apache-2.0. | bubbletea, go, word-processor, wordperfect
 
-## Experiments and curiosities
+## Exploratory implementations
 
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [emoji-encoder](https://github.com/LynnColeArt/emoji-encoder) | HTML | Hide secret messages in plain sight using invisible Unicode variation selectors! | emoji, html, steganography
-[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Hamster Dance Auditions — fleet mission: React CRUD + sqlite (built by Fleet Kitty, 2026-11-09) | crud, javascript, react, sqlite
-[InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | A test repo | test-project, typescript
-[noai](https://github.com/LynnColeArt/noai) | Python | Protect your voice. Remove your words. A satirical, structure-preserving HTML garbler with unnecessarily serious engineering. | html, python, satire
+[hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Test application for persistent data operations in React and SQLite. | crud, javascript, react, sqlite
+[InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | Application test repository. | test-project, typescript
+[noai](https://github.com/LynnColeArt/noai) | Python | Transformation of HTML text while preserving document structure. | html, python, satire
 
 ## Forks
 
