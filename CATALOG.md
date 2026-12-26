@@ -2,7 +2,7 @@
 
 [Projects A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/PROJECTS.md) · [Topics A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/TOPICS.md) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
 
-121 public repositories excluding this index. Language is GitHub’s primary language.
+124 public repositories excluding this index. Language is GitHub’s primary language.
 
 - [Computer graphics and image processing](#computer-graphics-and-image-processing) (15)
 - [Audio and video processing](#audio-and-video-processing) (8)
@@ -15,6 +15,7 @@
 - [Discontinued projects](#discontinued-projects) (9)
 - [Application software and publishing](#application-software-and-publishing) (7)
 - [Exploratory implementations](#exploratory-implementations) (4)
+- [Needs classification](#needs-classification) (3)
 - [Forks](#forks) (25)
 - [Archived](#archived) (7)
 
@@ -161,6 +162,14 @@ Project | Language | Description | Topics
 [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Generated test application for managing audition records with React, Express and SQLite. | crud, javascript, nodejs, react, sqlite, typescript
 [InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | Documents and implements a community application with interfaces for posts, social connections, local business listings, marketplace entries and chat. | social-network, typescript, websocket
 [noai](https://github.com/LynnColeArt/noai) | Python | Satirical experiment in replacing readable HTML text with deterministic pseudotext while preserving document structure and links. | html, python, satire
+
+## Needs classification
+
+Project | Language | Description | Topics
+--- | --- | --- | ---
+[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Python | Procedural 3D trees and grass for Stick Man, with a GTK editor and native MCP previews. | —
+[orbit](https://github.com/LynnColeArt/orbit) | Python | An MCP graphics proof of concept. Python generates an Apollonian packing and Underpaint Studio renders it live, layer by layer. | creative-coding, fractals, mcp, model-context-protocol, python
+[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | JavaScript | Editable brush masters, stroke previews and installable brush packs for Underpaint. | —
 
 ## Forks
 

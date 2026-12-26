@@ -22,6 +22,7 @@ Subject | Scope | Repositories
 [Agent architectures and memory](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#agent-architectures-and-memory) | Persistent state, memory organization and access to external services | 6
 [Application software and publishing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#application-software-and-publishing) | Word processing, document production and web publishing | 7
 [Exploratory implementations](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#exploratory-implementations) | Text encoding, document transformation and application test cases | 4
+[Needs classification](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#needs-classification) | Pending editorial review | 3
 
 [Discontinued projects (9)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#discontinued-projects) · [Forks (25)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#forks) · [Archived (7)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#archived)
 

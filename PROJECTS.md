@@ -66,6 +66,7 @@ Project | Description
 Project | Description
 --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Ports eight AWS-compatible service emulators from Floci to Go for local use as a server or embedded library.
+[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Procedural 3D trees and grass for Stick Man, with a GTK editor and native MCP previews.
 [FramePicker](https://github.com/LynnColeArt/FramePicker) (Fork) | Samples frames at fixed intervals and generates HTML comparisons for reviewing redrawn image sequences.
 [Frumpy](https://github.com/LynnColeArt/Frumpy) | Implements multidimensional arrays in Fortran 2018 with NumPy-style broadcasting, slicing, views and reductions.
 
@@ -158,6 +159,7 @@ Project | Description
 [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) | Adapted OpenClaw Canvas to present interactive web interfaces during Busy38 agent sessions.
 [openheic](https://github.com/LynnColeArt/openheic) | Encodes and decodes HEIC still images in Zig and inspects HEIF container structure without decoding pixel data.
 [openshot-qt-with-hacks](https://github.com/LynnColeArt/openshot-qt-with-hacks) (Fork) | Provides the Qt interface for OpenShot video editing, including multitrack composition and keyframe animation.
+[orbit](https://github.com/LynnColeArt/orbit) | An MCP graphics proof of concept. Python generates an Apollonian packing and Underpaint Studio renders it live, layer by layer.
 
 ## P
 
@@ -227,6 +229,7 @@ Project | Description
 Project | Description
 --- | ---
 [underfit](https://github.com/LynnColeArt/underfit) (Fork) | Provides a dashboard for training low-rank adapters for Stable Audio 3 on local NVIDIA hardware.
+[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | Editable brush masters, stroke previews and installable brush packs for Underpaint.
 
 ## V
 

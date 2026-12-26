@@ -63,6 +63,7 @@ compiler | [gwbc](https://github.com/LynnColeArt/gwbc) · [ruby-tumbler-](https:
 computer-vision | [relief](https://github.com/LynnColeArt/relief) · [trace-it](https://github.com/LynnColeArt/trace-it)
 cpp | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [libforward](https://github.com/LynnColeArt/libforward)
 cpu | [guda](https://github.com/LynnColeArt/guda)
+creative-coding | [orbit](https://github.com/LynnColeArt/orbit)
 credential-management | [squidkeys](https://github.com/LynnColeArt/squidkeys)
 crud | [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) · [schema-baron](https://github.com/LynnColeArt/schema-baron)
 csharp | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
@@ -103,6 +104,7 @@ film-emulation | [imposter](https://github.com/LynnColeArt/imposter)
 film-production | [screenwriter](https://github.com/LynnColeArt/screenwriter)
 form-builder | [schema-baron](https://github.com/LynnColeArt/schema-baron)
 fortran | [Frumpy](https://github.com/LynnColeArt/Frumpy) · [glamin](https://github.com/LynnColeArt/glamin) · [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Mizu](https://github.com/LynnColeArt/Mizu) · [sporkle](https://github.com/LynnColeArt/sporkle) (Incomplete)
+fractals | [orbit](https://github.com/LynnColeArt/orbit)
 full-stack | [PEE](https://github.com/LynnColeArt/PEE)
 
 ## G
@@ -186,8 +188,9 @@ GitHub topic | Projects
 macos | [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) · [stickman](https://github.com/LynnColeArt/stickman)
 markdown | [agent-notebook](https://github.com/LynnColeArt/agent-notebook) · [Inkbite](https://github.com/LynnColeArt/Inkbite)
 mathematics | [school-calc](https://github.com/LynnColeArt/school-calc)
-mcp | [schema-baron](https://github.com/LynnColeArt/schema-baron) · [squidkeys](https://github.com/LynnColeArt/squidkeys) · [stickman](https://github.com/LynnColeArt/stickman) · [workbox](https://github.com/LynnColeArt/workbox) (Early prototype)
+mcp | [orbit](https://github.com/LynnColeArt/orbit) · [schema-baron](https://github.com/LynnColeArt/schema-baron) · [squidkeys](https://github.com/LynnColeArt/squidkeys) · [stickman](https://github.com/LynnColeArt/stickman) · [workbox](https://github.com/LynnColeArt/workbox) (Early prototype)
 microsoft-teams | [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued)
+model-context-protocol | [orbit](https://github.com/LynnColeArt/orbit)
 mongodb | [Thimble](https://github.com/LynnColeArt/Thimble)
 multidimensional-arrays | [Frumpy](https://github.com/LynnColeArt/Frumpy)
 multimodal | [Mizu](https://github.com/LynnColeArt/Mizu) · [Monocle](https://github.com/LynnColeArt/Monocle)
@@ -228,7 +231,7 @@ pipewire | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-vo
 plugins | [spindle](https://github.com/LynnColeArt/spindle) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
 programming-language | [glamin](https://github.com/LynnColeArt/glamin) · [Intercal4](https://github.com/LynnColeArt/Intercal4) · [Phlame](https://github.com/LynnColeArt/Phlame) · [shorthand](https://github.com/LynnColeArt/shorthand)
 property-based-testing | [jqwik](https://github.com/LynnColeArt/jqwik) (Fork)
-python | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) · [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) · [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) · [busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) · [busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued) · [busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued) · [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued) · [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued) · [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued) · [captainhook](https://github.com/LynnColeArt/captainhook) · [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse) · [Monocle](https://github.com/LynnColeArt/Monocle) · [noai](https://github.com/LynnColeArt/noai) · [NoiseBender](https://github.com/LynnColeArt/NoiseBender) · [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) · [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) · [Paneful](https://github.com/LynnColeArt/Paneful) · [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
+python | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) · [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) · [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) · [busy-bridge](https://github.com/LynnColeArt/busy-bridge) (Discontinued) · [busy-installer](https://github.com/LynnColeArt/busy-installer) (Discontinued) · [busy38-discord](https://github.com/LynnColeArt/busy38-discord) (Discontinued) · [busy38-management-ui](https://github.com/LynnColeArt/busy38-management-ui) (Discontinued) · [Busy38-Teams](https://github.com/LynnColeArt/Busy38-Teams) (Discontinued) · [busy38-telegram](https://github.com/LynnColeArt/busy38-telegram) (Discontinued) · [captainhook](https://github.com/LynnColeArt/captainhook) · [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse) · [Monocle](https://github.com/LynnColeArt/Monocle) · [noai](https://github.com/LynnColeArt/noai) · [NoiseBender](https://github.com/LynnColeArt/NoiseBender) · [openclaw-browser-for-busy38](https://github.com/LynnColeArt/openclaw-browser-for-busy38) (Discontinued) · [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) · [orbit](https://github.com/LynnColeArt/orbit) · [Paneful](https://github.com/LynnColeArt/Paneful) · [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) · [spindle-python](https://github.com/LynnColeArt/spindle-python)
 
 ## Q
 
