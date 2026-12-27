@@ -12,7 +12,7 @@ The subject index assigns each repository to one principal area. The topic index
 
 Subject | Scope | Repositories
 --- | --- | ---:
-[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 15
+[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 18
 [Audio and video processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#audio-and-video-processing) | Speech transcription, voice transformation, screen capture and video editing | 8
 [Programming languages and compilers](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#programming-languages-and-compilers) | Language design, compilation and behavioral comparison of implementations | 7
 [Numerical computing and machine learning](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#numerical-computing-and-machine-learning) | Array operations, linear algebra, heterogeneous computation and model inference | 10
@@ -22,7 +22,6 @@ Subject | Scope | Repositories
 [Agent architectures and memory](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#agent-architectures-and-memory) | Persistent state, memory organization and access to external services | 6
 [Application software and publishing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#application-software-and-publishing) | Word processing, document production and web publishing | 7
 [Exploratory implementations](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#exploratory-implementations) | Text encoding, document transformation and application test cases | 4
-[Needs classification](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#needs-classification) | Pending editorial review | 3
 
 [Discontinued projects (9)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#discontinued-projects) · [Forks (25)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#forks) · [Archived (7)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#archived)
 

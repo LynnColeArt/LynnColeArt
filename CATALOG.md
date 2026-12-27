@@ -4,7 +4,7 @@
 
 124 public repositories excluding this index. Language is GitHub’s primary language.
 
-- [Computer graphics and image processing](#computer-graphics-and-image-processing) (15)
+- [Computer graphics and image processing](#computer-graphics-and-image-processing) (18)
 - [Audio and video processing](#audio-and-video-processing) (8)
 - [Programming languages and compilers](#programming-languages-and-compilers) (7)
 - [Numerical computing and machine learning](#numerical-computing-and-machine-learning) (10)
@@ -15,7 +15,6 @@
 - [Discontinued projects](#discontinued-projects) (9)
 - [Application software and publishing](#application-software-and-publishing) (7)
 - [Exploratory implementations](#exploratory-implementations) (4)
-- [Needs classification](#needs-classification) (3)
 - [Forks](#forks) (25)
 - [Archived](#archived) (7)
 
@@ -25,6 +24,7 @@ Project | Language | Description | Topics
 --- | --- | --- | ---
 [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Python | Converts raster images to colored ASCII characters and writes the result as HTML. | ascii-art, image-processing, python
 [ExquisiteCorpse](https://github.com/LynnColeArt/ExquisiteCorpse) | Go | Crops successive contributions to a collaborative drawing so that each participant sees only the adjoining edge. | collaborative-art, go, image-processing, python, surrealism
+[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Python | Generates trees and grass from a seed and previews the grove in Stick Man over MCP. Each plant remains independently editable. | —
 [ImageGrabber](https://github.com/LynnColeArt/ImageGrabber) | PHP | Samples a specified fraction of an image collection at random and copies the selected files to a separate directory. | cli, image-dataset, php, random-sampling
 [imposter](https://github.com/LynnColeArt/imposter) | TypeScript | Simulates color negative exposure, chemical development and photographic printing with interactive previews. | film-emulation, image-processing, typescript
 [krita-brushes](https://github.com/LynnColeArt/krita-brushes) | Python | Provides ten mask-based brushes and a pigment blender for digital portrait painting in Krita. | brushes, digital-painting, krita
@@ -32,12 +32,14 @@ Project | Language | Description | Topics
 [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity) | C# | Transfers material assignments between Character Creator 4 and VRM models in Unity’s High Definition Render Pipeline. | csharp, hdrp, unity, vrm
 [NoiseBender](https://github.com/LynnColeArt/NoiseBender) | Python | Proposes methods for generating image perturbations and estimating their effect on image synthesis. | image-processing, python, stable-diffusion
 [openheic](https://github.com/LynnColeArt/openheic) | Zig | Encodes and decodes HEIC still images in Zig and inspects HEIF container structure without decoding pixel data. | heic, heif, image-processing, zig
+[orbit](https://github.com/LynnColeArt/orbit) | Python | Computes an Apollonian circle packing in Python and draws each generation on a separate layer in Underpaint Studio over MCP. | creative-coding, fractals, mcp, model-context-protocol, python
 [Paneful](https://github.com/LynnColeArt/Paneful) | Python | Partitions a source image into layers that can be rearranged to construct a collage. | collage, image-processing, python
-[relief](https://github.com/LynnColeArt/relief) | Zig | Reconstructs surface detail from calibrated intensity or normal measurements and studies which features survive a single exposure. | computer-vision, depth-estimation, surface-reconstruction, zig
+[relief](https://github.com/LynnColeArt/relief) | Zig | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Simulations test which details can be recovered from a single exposure. | computer-vision, depth-estimation, surface-reconstruction, zig
 [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet) | Zig | Maps tablet pressure samples through a configurable response curve in Zig. | graphics-tablet, pen-pressure, zig
 [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting) | Zig | Implements texture painting and rendering on 3D surfaces in Zig, using a Rust implementation as a behavioral reference. | 3d-graphics, rendering, texture-painting, zig
-[stickman](https://github.com/LynnColeArt/stickman) | Zig | Models articulated figures as points and branches, supports keyframe animation and exports animated GLB files. | 3d-graphics, 3d-modeling, animation, gltf, linux, macos, mcp, zig
-[trace-it](https://github.com/LynnColeArt/trace-it) | Zig | Studies which stacking orders are consistent with a bitmap of overlapping convex shapes and how to represent ambiguity in vector output. | bitmap-tracing, computer-vision, image-processing, vectorization, zig
+[stickman](https://github.com/LynnColeArt/stickman) | Zig | Exports keyframe animations of articulated figures and B-spline surfaces as GLB files. Its MCP server previews proposed edits before applying them to a shared scene. | 3d-graphics, 3d-modeling, animation, gltf, linux, macos, mcp, zig
+[trace-it](https://github.com/LynnColeArt/trace-it) | Zig | Traces RGB bitmaps into editable SVG layers. Under a convex shape model, it tests possible stacking orders and can reconstruct hidden portions of objects. | bitmap-tracing, computer-vision, image-processing, vectorization, zig
+[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | JavaScript | Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint. | —
 
 ## Audio and video processing
 
@@ -162,14 +164,6 @@ Project | Language | Description | Topics
 [hamster-dance-auditions-test](https://github.com/LynnColeArt/hamster-dance-auditions-test) | JavaScript | Generated test application for managing audition records with React, Express and SQLite. | crud, javascript, nodejs, react, sqlite, typescript
 [InsideRS](https://github.com/LynnColeArt/InsideRS) | TypeScript | Documents and implements a community application with interfaces for posts, social connections, local business listings, marketplace entries and chat. | social-network, typescript, websocket
 [noai](https://github.com/LynnColeArt/noai) | Python | Satirical experiment in replacing readable HTML text with deterministic pseudotext while preserving document structure and links. | html, python, satire
-
-## Needs classification
-
-Project | Language | Description | Topics
---- | --- | --- | ---
-[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Python | Procedural 3D trees and grass for Stick Man, with a GTK editor and native MCP previews. | —
-[orbit](https://github.com/LynnColeArt/orbit) | Python | An MCP graphics proof of concept. Python generates an Apollonian packing and Underpaint Studio renders it live, layer by layer. | creative-coding, fractals, mcp, model-context-protocol, python
-[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | JavaScript | Editable brush masters, stroke previews and installable brush packs for Underpaint. | —
 
 ## Forks
 

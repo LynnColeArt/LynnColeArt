@@ -66,7 +66,7 @@ Project | Description
 Project | Description
 --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Ports eight AWS-compatible service emulators from Floci to Go for local use as a server or embedded library.
-[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Procedural 3D trees and grass for Stick Man, with a GTK editor and native MCP previews.
+[forest-generation-lab](https://github.com/LynnColeArt/forest-generation-lab) | Generates trees and grass from a seed and previews the grove in Stick Man over MCP. Each plant remains independently editable.
 [FramePicker](https://github.com/LynnColeArt/FramePicker) (Fork) | Samples frames at fixed intervals and generates HTML comparisons for reviewing redrawn image sequences.
 [Frumpy](https://github.com/LynnColeArt/Frumpy) | Implements multidimensional arrays in Fortran 2018 with NumPy-style broadcasting, slicing, views and reductions.
 
@@ -159,7 +159,7 @@ Project | Description
 [openclaw-canvas-for-busy38](https://github.com/LynnColeArt/openclaw-canvas-for-busy38) (Discontinued) | Adapted OpenClaw Canvas to present interactive web interfaces during Busy38 agent sessions.
 [openheic](https://github.com/LynnColeArt/openheic) | Encodes and decodes HEIC still images in Zig and inspects HEIF container structure without decoding pixel data.
 [openshot-qt-with-hacks](https://github.com/LynnColeArt/openshot-qt-with-hacks) (Fork) | Provides the Qt interface for OpenShot video editing, including multitrack composition and keyframe animation.
-[orbit](https://github.com/LynnColeArt/orbit) | An MCP graphics proof of concept. Python generates an Apollonian packing and Underpaint Studio renders it live, layer by layer.
+[orbit](https://github.com/LynnColeArt/orbit) | Computes an Apollonian circle packing in Python and draws each generation on a separate layer in Underpaint Studio over MCP.
 
 ## P
 
@@ -187,7 +187,7 @@ Project | Description
 Project | Description
 --- | ---
 [region127](https://github.com/LynnColeArt/region127) | Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use.
-[relief](https://github.com/LynnColeArt/relief) | Reconstructs surface detail from calibrated intensity or normal measurements and studies which features survive a single exposure.
+[relief](https://github.com/LynnColeArt/relief) | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Simulations test which details can be recovered from a single exposure.
 [ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | Empty repository reserved for a proposed native Ruby compiler.
 
 ## S
@@ -213,7 +213,7 @@ Project | Description
 [sporkle](https://github.com/LynnColeArt/sporkle) (Incomplete) | Investigates parallel execution across heterogeneous processors. GPU support remains provisional during migration to Kronos-compute.
 [squidkeys](https://github.com/LynnColeArt/squidkeys) | Stores encrypted credentials in DuckDB and mediates access for local agents through HTTP and the Model Context Protocol.
 [SquidKeys-python](https://github.com/LynnColeArt/SquidKeys-python) (Archived) | Stores encrypted credentials in DuckDB and exposes a common storage engine through FastAPI and the Model Context Protocol.
-[stickman](https://github.com/LynnColeArt/stickman) | Models articulated figures as points and branches, supports keyframe animation and exports animated GLB files.
+[stickman](https://github.com/LynnColeArt/stickman) | Exports keyframe animations of articulated figures and B-spline surfaces as GLB files. Its MCP server previews proposed edits before applying them to a shared scene.
 
 ## T
 
@@ -221,7 +221,7 @@ Project | Description
 --- | ---
 [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | Exports individual Claude conversations from a Chromium browser as JSON files.
 [Thimble](https://github.com/LynnColeArt/Thimble) | Exposes agent operations through a Go REST service with OpenAPI definitions, MongoDB storage and Qdrant vector search.
-[trace-it](https://github.com/LynnColeArt/trace-it) | Studies which stacking orders are consistent with a bitmap of overlapping convex shapes and how to represent ambiguity in vector output.
+[trace-it](https://github.com/LynnColeArt/trace-it) | Traces RGB bitmaps into editable SVG layers. Under a convex shape model, it tests possible stacking orders and can reconstruct hidden portions of objects.
 [transcriber](https://github.com/LynnColeArt/transcriber) | Combines speech recognition and speaker diarization to produce speaker-labeled transcripts and subtitles from audio or video.
 
 ## U
@@ -229,7 +229,7 @@ Project | Description
 Project | Description
 --- | ---
 [underfit](https://github.com/LynnColeArt/underfit) (Fork) | Provides a dashboard for training low-rank adapters for Stable Audio 3 on local NVIDIA hardware.
-[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | Editable brush masters, stroke previews and installable brush packs for Underpaint.
+[underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint.
 
 ## V
 

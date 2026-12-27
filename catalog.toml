@@ -37,6 +37,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "emoji-encoder" = "Encodes text as a sequence of Unicode variation selectors attached to a base character."
 "ExquisiteCorpse" = "Crops successive contributions to a collaborative drawing so that each participant sees only the adjoining edge."
 "flocigo" = "Ports eight AWS-compatible service emulators from Floci to Go for local use as a server or embedded library."
+"forest-generation-lab" = "Generates trees and grass from a seed and previews the grove in Stick Man over MCP. Each plant remains independently editable."
 "FramePicker" = "Samples frames at fixed intervals and generates HTML comparisons for reviewing redrawn image sequences."
 "Frumpy" = "Implements multidimensional arrays in Fortran 2018 with NumPy-style broadcasting, slicing, views and reductions."
 "gat" = "Manages Git identities and switches account settings and optional SSH identities across repositories."
@@ -84,6 +85,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "openclaw-canvas-for-busy38" = "Adapted OpenClaw Canvas to present interactive web interfaces during Busy38 agent sessions."
 "openheic" = "Encodes and decodes HEIC still images in Zig and inspects HEIF container structure without decoding pixel data."
 "openshot-qt-with-hacks" = "Provides the Qt interface for OpenShot video editing, including multitrack composition and keyframe animation."
+"orbit" = "Computes an Apollonian circle packing in Python and draws each generation on a separate layer in Underpaint Studio over MCP."
 "Paneful" = "Partitions a source image into layers that can be rearranged to construct a collage."
 "PEE" = "Tests whether coding agents preserve business rules and persistent state across ordering, preparation and delivery in a simulated restaurant operation."
 "perturbation-recall" = "Studies whether a language model can identify a past activation intervention independently of textual cues. Testing remained exploratory."
@@ -96,7 +98,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "qwen-in-a-spreadsheet" = "Stores a quantized Qwen 3.5 checkpoint in a LibreOffice workbook. Formulas demonstrate normalization, while llama.cpp performs inference."
 "Qwenywhere" = "Selects a Qwen3 model according to available hardware and serves it through a containerized, OpenAI-compatible API."
 "region127" = "Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use."
-"relief" = "Reconstructs surface detail from calibrated intensity or normal measurements and studies which features survive a single exposure."
+"relief" = "Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Simulations test which details can be recovered from a single exposure."
 "ruby-tumbler-" = "Empty repository reserved for a proposed native Ruby compiler."
 "saccharin-voice-changer" = "Processes live microphone input through a prototype signal processing pipeline and exposes the output as a PipeWire virtual microphone."
 "schema-baron" = "Generates TypeScript and Next.js applications from database schemas, interface definitions, actions and access rules."
@@ -117,12 +119,13 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "sporkle" = "Investigates parallel execution across heterogeneous processors. GPU support remains provisional during migration to Kronos-compute."
 "squidkeys" = "Stores encrypted credentials in DuckDB and mediates access for local agents through HTTP and the Model Context Protocol."
 "SquidKeys-python" = "Stores encrypted credentials in DuckDB and exposes a common storage engine through FastAPI and the Model Context Protocol."
-"stickman" = "Models articulated figures as points and branches, supports keyframe animation and exports animated GLB files."
+"stickman" = "Exports keyframe animations of articulated figures and B-spline surfaces as GLB files. Its MCP server previews proposed edits before applying them to a shared scene."
 "The-Claudinator" = "Exports individual Claude conversations from a Chromium browser as JSON files."
 "Thimble" = "Exposes agent operations through a Go REST service with OpenAPI definitions, MongoDB storage and Qdrant vector search."
-"trace-it" = "Studies which stacking orders are consistent with a bitmap of overlapping convex shapes and how to represent ambiguity in vector output."
+"trace-it" = "Traces RGB bitmaps into editable SVG layers. Under a convex shape model, it tests possible stacking orders and can reconstruct hidden portions of objects."
 "transcriber" = "Combines speech recognition and speaker diarization to produce speaker-labeled transcripts and subtitles from audio or video."
 "underfit" = "Provides a dashboard for training low-rank adapters for Stable Audio 3 on local NVIDIA hardware."
+"underpaint-brushes" = "Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint."
 "vllm-omni" = "Extends vLLM to serve multimodal models, including joint audio and video generation."
 "voice-changer" = "Empty repository reserved for a proposed Linux virtual microphone with voice processing."
 "void-redux" = "Integrates coding agents with an editor that records checkpoints and displays changes across model providers."
@@ -137,6 +140,9 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
     "relief",
     "openheic",
     "stickman",
+    "forest-generation-lab",
+    "orbit",
+    "underpaint-brushes",
     "libforward",
     "krita-brushes",
     "scoundrill-tablet",
