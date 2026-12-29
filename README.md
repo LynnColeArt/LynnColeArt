@@ -12,7 +12,7 @@ The subject index assigns each repository to one principal area. The topic index
 
 Subject | Scope | Repositories
 --- | --- | ---:
-[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 18
+[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 19
 [Audio and video processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#audio-and-video-processing) | Speech transcription, voice transformation, screen capture and video editing | 8
 [Programming languages and compilers](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#programming-languages-and-compilers) | Language design, compilation and behavioral comparison of implementations | 7
 [Numerical computing and machine learning](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#numerical-computing-and-machine-learning) | Array operations, linear algebra, heterogeneous computation and model inference | 10

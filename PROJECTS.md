@@ -167,6 +167,7 @@ Project | Description
 --- | ---
 [Paneful](https://github.com/LynnColeArt/Paneful) | Partitions a source image into layers that can be rearranged to construct a collage.
 [PEE](https://github.com/LynnColeArt/PEE) | Tests whether coding agents preserve business rules and persistent state across ordering, preparation and delivery in a simulated restaurant operation.
+[pentimento](https://github.com/LynnColeArt/pentimento) | Uses a center and radius supplied by the user to segment a subject in a flattened PNG. It saves the subject and estimated background as editable OpenRaster layers.
 [perturbation-recall](https://github.com/LynnColeArt/perturbation-recall) (Archived) | Studies whether a language model can identify a past activation intervention independently of textual cues. Testing remained exploratory.
 [Phlame](https://github.com/LynnColeArt/Phlame) | Studies whether trained representations can execute PHP-derived programs subject to explicit contracts on results and side effects.
 [pontificate](https://github.com/LynnColeArt/pontificate) | Experimental Linux video editor with a Zig editing engine and a Qt interface for timeline operations.
@@ -187,7 +188,7 @@ Project | Description
 Project | Description
 --- | ---
 [region127](https://github.com/LynnColeArt/region127) | Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use.
-[relief](https://github.com/LynnColeArt/relief) | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Simulations test which details can be recovered from a single exposure.
+[relief](https://github.com/LynnColeArt/relief) | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Experiments test which details survive a single exposure and how well surface appearance persists across generated frames.
 [ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | Empty repository reserved for a proposed native Ruby compiler.
 
 ## S

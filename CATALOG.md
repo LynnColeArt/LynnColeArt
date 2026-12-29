@@ -2,9 +2,9 @@
 
 [Projects A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/PROJECTS.md) · [Topics A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/TOPICS.md) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
 
-124 public repositories excluding this index. Language is GitHub’s primary language.
+125 public repositories excluding this index. Language is GitHub’s primary language.
 
-- [Computer graphics and image processing](#computer-graphics-and-image-processing) (18)
+- [Computer graphics and image processing](#computer-graphics-and-image-processing) (19)
 - [Audio and video processing](#audio-and-video-processing) (8)
 - [Programming languages and compilers](#programming-languages-and-compilers) (7)
 - [Numerical computing and machine learning](#numerical-computing-and-machine-learning) (10)
@@ -34,7 +34,8 @@ Project | Language | Description | Topics
 [openheic](https://github.com/LynnColeArt/openheic) | Zig | Encodes and decodes HEIC still images in Zig and inspects HEIF container structure without decoding pixel data. | heic, heif, image-processing, zig
 [orbit](https://github.com/LynnColeArt/orbit) | Python | Computes an Apollonian circle packing in Python and draws each generation on a separate layer in Underpaint Studio over MCP. | creative-coding, fractals, mcp, model-context-protocol, python
 [Paneful](https://github.com/LynnColeArt/Paneful) | Python | Partitions a source image into layers that can be rearranged to construct a collage. | collage, image-processing, python
-[relief](https://github.com/LynnColeArt/relief) | Zig | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Simulations test which details can be recovered from a single exposure. | computer-vision, depth-estimation, surface-reconstruction, zig
+[pentimento](https://github.com/LynnColeArt/pentimento) | Zig | Uses a center and radius supplied by the user to segment a subject in a flattened PNG. It saves the subject and estimated background as editable OpenRaster layers. | —
+[relief](https://github.com/LynnColeArt/relief) | Python | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Experiments test which details survive a single exposure and how well surface appearance persists across generated frames. | computer-vision, depth-estimation, surface-reconstruction, zig
 [scoundrill-tablet](https://github.com/LynnColeArt/scoundrill-tablet) | Zig | Maps tablet pressure samples through a configurable response curve in Zig. | graphics-tablet, pen-pressure, zig
 [scoundrill-texture-painting](https://github.com/LynnColeArt/scoundrill-texture-painting) | Zig | Implements texture painting and rendering on 3D surfaces in Zig, using a Rust implementation as a behavioral reference. | 3d-graphics, rendering, texture-painting, zig
 [stickman](https://github.com/LynnColeArt/stickman) | Zig | Exports keyframe animations of articulated figures and B-spline surfaces as GLB files. Its MCP server previews proposed edits before applying them to a shared scene. | 3d-graphics, 3d-modeling, animation, gltf, linux, macos, mcp, zig
