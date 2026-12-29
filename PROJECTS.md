@@ -75,7 +75,7 @@ Project | Description
 Project | Description
 --- | ---
 [gat](https://github.com/LynnColeArt/gat) | Manages Git identities and switches account settings and optional SSH identities across repositories.
-[gemm-related](https://github.com/LynnColeArt/gemm-related) | Proposed experiments in general matrix multiplication. The repository contains only a license.
+[gemm-related](https://github.com/LynnColeArt/gemm-related) | Proposed experiments in general matrix multiplication. No implementation or benchmark results yet.
 [gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Publishes Git commit identifiers through the BitTorrent distributed hash table and transfers packfiles as torrents.
 [glamin](https://github.com/LynnColeArt/glamin) | Investigates execution by traversal of a vector index. The asynchronous runtime and index are implemented, while the geometric logic layer remains experimental.
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | Integrates the Glamin runtime with a llama.cpp inference graph to study executable associative memory during transformer inference.
@@ -189,7 +189,7 @@ Project | Description
 --- | ---
 [region127](https://github.com/LynnColeArt/region127) | Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use.
 [relief](https://github.com/LynnColeArt/relief) | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Experiments test which details survive a single exposure and how well surface appearance persists across generated frames.
-[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | Empty repository reserved for a proposed native Ruby compiler.
+[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | Proposal for a native Ruby compiler. No implementation yet.
 
 ## S
 
@@ -237,7 +237,7 @@ Project | Description
 Project | Description
 --- | ---
 [vllm-omni](https://github.com/LynnColeArt/vllm-omni) (Fork) | Extends vLLM to serve multimodal models, including joint audio and video generation.
-[voice-changer](https://github.com/LynnColeArt/voice-changer) | Empty repository reserved for a proposed Linux virtual microphone with voice processing.
+[voice-changer](https://github.com/LynnColeArt/voice-changer) | Proposal for a Linux virtual microphone with voice processing. No implementation yet.
 [void-redux](https://github.com/LynnColeArt/void-redux) (Fork) | Integrates coding agents with an editor that records checkpoints and displays changes across model providers.
 
 ## W

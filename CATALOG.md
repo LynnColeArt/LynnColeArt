@@ -53,7 +53,7 @@ Project | Language | Description | Topics
 [Screenship](https://github.com/LynnColeArt/Screenship) | JavaScript | Captures selected regions, visible browser content or scrolling pages in Chrome and supports layered image editing. | chrome-extension, image-editing, javascript, screen-capture
 [screenwriter](https://github.com/LynnColeArt/screenwriter) | Zig | Stores structured screenplay data in ShovelerDB and exposes it through a Zig service and a web interface for film production. | film-production, nextjs, screenwriting, shovelerdb, zig
 [transcriber](https://github.com/LynnColeArt/transcriber) | Go | Combines speech recognition and speaker diarization to produce speaker-labeled transcripts and subtitles from audio or video. | go, speaker-diarization, speech-to-text, transcription, whisper
-[voice-changer](https://github.com/LynnColeArt/voice-changer) | — | Empty repository reserved for a proposed Linux virtual microphone with voice processing. | linux, voice-changer
+[voice-changer](https://github.com/LynnColeArt/voice-changer) | — | Proposal for a Linux virtual microphone with voice processing. No implementation yet. | linux, voice-changer
 
 ## Programming languages and compilers
 
@@ -63,7 +63,7 @@ Project | Language | Description | Topics
 [gwbc](https://github.com/LynnColeArt/gwbc) | Zig | Compiles a subset of line-numbered GW-BASIC through Zig to standalone Linux x86-64 executables. | compiler, gw-basic, zig
 [Intercal4](https://github.com/LynnColeArt/Intercal4) | — | Satirical language specification that expresses administrative rules as syntactic and runtime constraints. | esolang, intercal, programming-language, satire
 [Phlame](https://github.com/LynnColeArt/Phlame) | Go | Studies whether trained representations can execute PHP-derived programs subject to explicit contracts on results and side effects. | associative-memory, go, programming-language
-[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | — | Empty repository reserved for a proposed native Ruby compiler. | compiler, ruby
+[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | — | Proposal for a native Ruby compiler. No implementation yet. | compiler, ruby
 [shorthand](https://github.com/LynnColeArt/shorthand) | Zig | Reimplements the ShortHand server-side scripting language in Zig to study compatibility with its original runtime. | programming-language, scripting-language, web-development, zig
 [ziggify](https://github.com/LynnColeArt/ziggify) | Zig | Records the behavior of an existing program and compares a Zig port against those observations during migration. | code-migration, regression-testing, software-testing, zig
 
@@ -72,7 +72,7 @@ Project | Language | Description | Topics
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [Frumpy](https://github.com/LynnColeArt/Frumpy) | Fortran | Implements multidimensional arrays in Fortran 2018 with NumPy-style broadcasting, slicing, views and reductions. | fortran, multidimensional-arrays, numerical-computing
-[gemm-related](https://github.com/LynnColeArt/gemm-related) | — | Proposed experiments in general matrix multiplication. The repository contains only a license. | gemm
+[gemm-related](https://github.com/LynnColeArt/gemm-related) | — | Proposed experiments in general matrix multiplication. No implementation or benchmark results yet. | gemm
 [gofann](https://github.com/LynnColeArt/gofann) | Go | Ports the Fast Artificial Neural Network library to Go for constructing and training neural networks. | fann, go, neural-networks
 [guda](https://github.com/LynnColeArt/guda) | Go | Proof of concept for executing CUDA-compatible linear algebra operations on x86-64 CPUs. | blas, cpu, cuda, gemm, go, inference, linear-algebra, numerical-computing
 [Mizu](https://github.com/LynnColeArt/Mizu) | Fortran | Defines session management, caching and reporting for local multimodal inference. Numerical execution with model weights remains unimplemented. | fortran, llm, llm-inference, multimodal
