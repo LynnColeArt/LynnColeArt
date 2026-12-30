@@ -2,10 +2,10 @@
 
 [Projects A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/PROJECTS.md) · [Topics A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/TOPICS.md) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
 
-125 public repositories excluding this index. Language is GitHub’s primary language.
+124 public repositories excluding this index. Language is GitHub’s primary language.
 
 - [Computer graphics and image processing](#computer-graphics-and-image-processing) (19)
-- [Audio and video processing](#audio-and-video-processing) (8)
+- [Audio and video processing](#audio-and-video-processing) (7)
 - [Programming languages and compilers](#programming-languages-and-compilers) (7)
 - [Numerical computing and machine learning](#numerical-computing-and-machine-learning) (10)
 - [Experimental studies and benchmarks](#experimental-studies-and-benchmarks) (6)
@@ -53,7 +53,6 @@ Project | Language | Description | Topics
 [Screenship](https://github.com/LynnColeArt/Screenship) | JavaScript | Captures selected regions, visible browser content or scrolling pages in Chrome and supports layered image editing. | chrome-extension, image-editing, javascript, screen-capture
 [screenwriter](https://github.com/LynnColeArt/screenwriter) | Zig | Stores structured screenplay data in ShovelerDB and exposes it through a Zig service and a web interface for film production. | film-production, nextjs, screenwriting, shovelerdb, zig
 [transcriber](https://github.com/LynnColeArt/transcriber) | Go | Combines speech recognition and speaker diarization to produce speaker-labeled transcripts and subtitles from audio or video. | go, speaker-diarization, speech-to-text, transcription, whisper
-[voice-changer](https://github.com/LynnColeArt/voice-changer) | — | Proposal for a Linux virtual microphone with voice processing. No implementation yet. | linux, voice-changer
 
 ## Programming languages and compilers
 

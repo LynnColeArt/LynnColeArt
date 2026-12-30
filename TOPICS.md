@@ -175,7 +175,7 @@ GitHub topic | Projects
 latex | [invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go)
 libreoffice | [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet)
 linear-algebra | [guda](https://github.com/LynnColeArt/guda)
-linux | [pontificate](https://github.com/LynnColeArt/pontificate) · [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) · [stickman](https://github.com/LynnColeArt/stickman) · [voice-changer](https://github.com/LynnColeArt/voice-changer)
+linux | [pontificate](https://github.com/LynnColeArt/pontificate) · [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) · [stickman](https://github.com/LynnColeArt/stickman)
 llama-cpp | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet)
 llm | [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) · [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Mizu](https://github.com/LynnColeArt/Mizu) · [purple-php](https://github.com/LynnColeArt/purple-php) · [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock) · [qwen-in-a-spreadsheet](https://github.com/LynnColeArt/qwen-in-a-spreadsheet) · [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
 llm-inference | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) · [Mizu](https://github.com/LynnColeArt/Mizu) · [Qwenywhere](https://github.com/LynnColeArt/Qwenywhere)
@@ -318,7 +318,7 @@ vector-search | [glamin-experiment-1](https://github.com/LynnColeArt/glamin-expe
 vector-space | [glamin](https://github.com/LynnColeArt/glamin)
 vectorization | [trace-it](https://github.com/LynnColeArt/trace-it)
 video-editing | [pontificate](https://github.com/LynnColeArt/pontificate)
-voice-changer | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer) · [voice-changer](https://github.com/LynnColeArt/voice-changer)
+voice-changer | [saccharin-voice-changer](https://github.com/LynnColeArt/saccharin-voice-changer)
 vrm | [MaterialSwitcherCC4Unity](https://github.com/LynnColeArt/MaterialSwitcherCC4Unity)
 
 ## W

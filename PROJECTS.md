@@ -237,7 +237,6 @@ Project | Description
 Project | Description
 --- | ---
 [vllm-omni](https://github.com/LynnColeArt/vllm-omni) (Fork) | Extends vLLM to serve multimodal models, including joint audio and video generation.
-[voice-changer](https://github.com/LynnColeArt/voice-changer) | Proposal for a Linux virtual microphone with voice processing. No implementation yet.
 [void-redux](https://github.com/LynnColeArt/void-redux) (Fork) | Integrates coding agents with an editor that records checkpoints and displays changes across model providers.
 
 ## W
