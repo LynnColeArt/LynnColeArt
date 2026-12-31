@@ -19,6 +19,7 @@ Project | Description
 [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Replicates an activation steering experiment and uses physiological control conditions to test whether first-person reports establish subjective experience.
 [AI-Maintainability-Analyzer](https://github.com/LynnColeArt/AI-Maintainability-Analyzer) | Measures Python control-flow complexity and comment density and assesses configuration files to estimate maintenance demands.
 [AsciiArtConverter](https://github.com/LynnColeArt/AsciiArtConverter) | Converts raster images to colored ASCII characters and writes the result as HTML.
+[astra-geometric-reasoning](https://github.com/LynnColeArt/astra-geometric-reasoning) | Tests whether GPT-2 follows the relevant chain of implications when two chains yield opposite answers. Matched training runs and interventions on attention heads distinguish proof generation from verdict selection.
 
 ## B
 
@@ -76,7 +77,7 @@ Project | Description
 --- | ---
 [gat](https://github.com/LynnColeArt/gat) | Manages Git identities and switches account settings and optional SSH identities across repositories.
 [gemm-related](https://github.com/LynnColeArt/gemm-related) | Proposed experiments in general matrix multiplication. No implementation or benchmark results yet.
-[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Publishes Git commit identifiers through the BitTorrent distributed hash table and transfers packfiles as torrents.
+[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Publishes Git references in signed profiles through the BitTorrent distributed hash table and transfers packfiles as torrents. It supports IPv6 peers and optional NAT-PMP port mapping.
 [glamin](https://github.com/LynnColeArt/glamin) | Investigates execution by traversal of a vector index. The asynchronous runtime and index are implemented, while the geometric logic layer remains experimental.
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | Integrates the Glamin runtime with a llama.cpp inference graph to study executable associative memory during transformer inference.
 [gofann](https://github.com/LynnColeArt/gofann) | Ports the Fast Artificial Neural Network library to Go for constructing and training neural networks.
@@ -170,6 +171,7 @@ Project | Description
 [pentimento](https://github.com/LynnColeArt/pentimento) | Uses a center and radius supplied by the user to segment a subject in a flattened PNG. It saves the subject and estimated background as editable OpenRaster layers.
 [perturbation-recall](https://github.com/LynnColeArt/perturbation-recall) (Archived) | Studies whether a language model can identify a past activation intervention independently of textual cues. Testing remained exploratory.
 [Phlame](https://github.com/LynnColeArt/Phlame) | Studies whether trained representations can execute PHP-derived programs subject to explicit contracts on results and side effects.
+[picked-sized](https://github.com/LynnColeArt/picked-sized) | PocketSized is a browser-based slide editor for arranging layers and animating elements on a canvas. An export frame defines the visible area of each slide.
 [pontificate](https://github.com/LynnColeArt/pontificate) | Experimental Linux video editor with a Zig editing engine and a Qt interface for timeline operations.
 [purple-php](https://github.com/LynnColeArt/purple-php) | Adds model calls to existing PHP applications through provider interfaces, schema validation, policy checks and audit records.
 [purple-php-provider-bedrock](https://github.com/LynnColeArt/purple-php-provider-bedrock) | Implements the Purple PHP provider interface for Amazon Bedrock, isolating AWS dependencies from the core SDK.
@@ -189,7 +191,7 @@ Project | Description
 --- | ---
 [region127](https://github.com/LynnColeArt/region127) | Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use.
 [relief](https://github.com/LynnColeArt/relief) | Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Experiments test which details survive a single exposure and how well surface appearance persists across generated frames.
-[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | Proposal for a native Ruby compiler. No implementation yet.
+[ruby-tumbler](https://github.com/LynnColeArt/ruby-tumbler) | Compiles selected Ruby methods ahead of time into native CRuby extensions with runtime guards. A separate runtime supports a Ruby subset and builds standalone Linux executables for small Rack applications.
 
 ## S
 
@@ -231,6 +233,7 @@ Project | Description
 --- | ---
 [underfit](https://github.com/LynnColeArt/underfit) (Fork) | Provides a dashboard for training low-rank adapters for Stable Audio 3 on local NVIDIA hardware.
 [underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint.
+[underpaint-sunset-lab](https://github.com/LynnColeArt/underpaint-sunset-lab) | Generates animated sunsets with camera motion, reflections and moving silhouettes. Exports scene elements to separate animation tracks in Underpaint.
 
 ## V
 

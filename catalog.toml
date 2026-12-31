@@ -15,6 +15,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "ai-hotbox" = "Replicates an activation steering experiment and uses physiological control conditions to test whether first-person reports establish subjective experience."
 "AI-Maintainability-Analyzer" = "Measures Python control-flow complexity and comment density and assesses configuration files to estimate maintenance demands."
 "AsciiArtConverter" = "Converts raster images to colored ASCII characters and writes the result as HTML."
+"astra-geometric-reasoning" = "Tests whether GPT-2 follows the relevant chain of implications when two chains yield opposite answers. Matched training runs and interventions on attention heads distinguish proof generation from verdict selection."
 "better-cal" = "Documents Cal.diy interface contracts and supplies test fixtures for an independent scheduling implementation."
 "BlankPresetsForUnivrm" = "Adds blank viseme and ARKit expression presets to UniVRM for models with existing blendshapes."
 "busy-bridge" = "Provided a command-line interface to Busy38 services for external agent systems."
@@ -42,7 +43,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "Frumpy" = "Implements multidimensional arrays in Fortran 2018 with NumPy-style broadcasting, slicing, views and reductions."
 "gat" = "Manages Git identities and switches account settings and optional SSH identities across repositories."
 "gemm-related" = "Proposed experiments in general matrix multiplication. No implementation or benchmark results yet."
-"gittorrent" = "Publishes Git commit identifiers through the BitTorrent distributed hash table and transfers packfiles as torrents."
+"gittorrent" = "Publishes Git references in signed profiles through the BitTorrent distributed hash table and transfers packfiles as torrents. It supports IPv6 peers and optional NAT-PMP port mapping."
 "glamin" = "Investigates execution by traversal of a vector index. The asynchronous runtime and index are implemented, while the geometric logic layer remains experimental."
 "glamin-experiment-1" = "Integrates the Glamin runtime with a llama.cpp inference graph to study executable associative memory during transformer inference."
 "gofann" = "Ports the Fast Artificial Neural Network library to Go for constructing and training neural networks."
@@ -91,6 +92,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "pentimento" = "Uses a center and radius supplied by the user to segment a subject in a flattened PNG. It saves the subject and estimated background as editable OpenRaster layers."
 "perturbation-recall" = "Studies whether a language model can identify a past activation intervention independently of textual cues. Testing remained exploratory."
 "Phlame" = "Studies whether trained representations can execute PHP-derived programs subject to explicit contracts on results and side effects."
+"picked-sized" = "PocketSized is a browser-based slide editor for arranging layers and animating elements on a canvas. An export frame defines the visible area of each slide."
 "pontificate" = "Experimental Linux video editor with a Zig editing engine and a Qt interface for timeline operations."
 "purple-php" = "Adds model calls to existing PHP applications through provider interfaces, schema validation, policy checks and audit records."
 "purple-php-provider-bedrock" = "Implements the Purple PHP provider interface for Amazon Bedrock, isolating AWS dependencies from the core SDK."
@@ -100,7 +102,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "Qwenywhere" = "Selects a Qwen3 model according to available hardware and serves it through a containerized, OpenAI-compatible API."
 "region127" = "Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use."
 "relief" = "Colorizes depth maps and reconstructs surface relief from measured normals or calibrated diffuse intensities. Experiments test which details survive a single exposure and how well surface appearance persists across generated frames."
-"ruby-tumbler-" = "Proposal for a native Ruby compiler. No implementation yet."
+"ruby-tumbler" = "Compiles selected Ruby methods ahead of time into native CRuby extensions with runtime guards. A separate runtime supports a Ruby subset and builds standalone Linux executables for small Rack applications."
 "saccharin-voice-changer" = "Processes live microphone input through a prototype signal processing pipeline and exposes the output as a PipeWire virtual microphone."
 "schema-baron" = "Generates TypeScript and Next.js applications from database schemas, interface definitions, actions and access rules."
 "school-calc" = "Presents intermediate steps in secondary-school mathematics problems so that readers can inspect the calculation."
@@ -127,8 +129,8 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 "transcriber" = "Combines speech recognition and speaker diarization to produce speaker-labeled transcripts and subtitles from audio or video."
 "underfit" = "Provides a dashboard for training low-rank adapters for Stable Audio 3 on local NVIDIA hardware."
 "underpaint-brushes" = "Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint."
+"underpaint-sunset-lab" = "Generates animated sunsets with camera motion, reflections and moving silhouettes. Exports scene elements to separate animation tracks in Underpaint."
 "vllm-omni" = "Extends vLLM to serve multimodal models, including joint audio and video generation."
-"voice-changer" = "Proposal for a Linux virtual microphone with voice processing. No implementation yet."
 "void-redux" = "Integrates coding agents with an editor that records checkpoints and displays changes across model providers."
 "watermarks-remover" = "Provides a Python service and agent interface for removing AI provenance markers from text and files."
 "wordling" = "Reimplements WordPerfect 5.1 for DOS on Linux in Go, retaining native document formats and companion files."
@@ -144,6 +146,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
     "forest-generation-lab",
     "orbit",
     "underpaint-brushes",
+    "underpaint-sunset-lab",
     "libforward",
     "krita-brushes",
     "scoundrill-tablet",
@@ -163,7 +166,6 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
     "motion-maker",
     "Screenship",
     "transcriber",
-    "voice-changer",
     "saccharin-voice-changer",
     "Crunchy",
 ]
@@ -173,7 +175,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
     "gwbc",
     "ziggify",
     "shorthand",
-    "ruby-tumbler-",
+    "ruby-tumbler",
     "Intercal4",
 ]
 "Numerical computing and machine learning" = [
@@ -190,6 +192,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
 ]
 "Experimental studies and benchmarks" = [
     "ai-hotbox",
+    "astra-geometric-reasoning",
     "glamin-experiment-1",
     "darwin-go-del",
     "PEE",
@@ -240,6 +243,7 @@ HAV Protocol is under development as the intended successor to Hubnot and GitTor
     "wordling",
     "invoice-manager",
     "AdequateGalleryGenerator",
+    "picked-sized",
     "better-cal",
     "school-calc",
     "lynncoleart-website",
@@ -263,9 +267,9 @@ sporkle = "Incomplete"
 "Audio and video processing" = "Speech transcription, voice transformation, screen capture and video editing"
 "Programming languages and compilers" = "Language design, compilation and behavioral comparison of implementations"
 "Numerical computing and machine learning" = "Array operations, linear algebra, heterogeneous computation and model inference"
-"Experimental studies and benchmarks" = "Reproducibility, associative memory and evaluation of coding agents"
+"Experimental studies and benchmarks" = "Reproducibility, associative memory, deductive reasoning and evaluation of coding agents"
 "Version control and infrastructure" = "Distributed Git protocols, repository collaboration and local service emulation"
 "Data management and software engineering" = "Embedded databases, document conversion, package management and static analysis"
 "Agent architectures and memory" = "Persistent state, memory organization and access to external services"
-"Application software and publishing" = "Word processing, document production and web publishing"
+"Application software and publishing" = "Word processing, slide editing, document production and web publishing"
 "Exploratory implementations" = "Text encoding, document transformation and application test cases"

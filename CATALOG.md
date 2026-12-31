@@ -2,18 +2,18 @@
 
 [Projects A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/PROJECTS.md) · [Topics A–Z](https://github.com/LynnColeArt/LynnColeArt/blob/main/TOPICS.md) · [Full catalog](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md)
 
-124 public repositories excluding this index. Language is GitHub’s primary language.
+127 public repositories excluding this index. Language is GitHub’s primary language.
 
-- [Computer graphics and image processing](#computer-graphics-and-image-processing) (19)
+- [Computer graphics and image processing](#computer-graphics-and-image-processing) (20)
 - [Audio and video processing](#audio-and-video-processing) (7)
 - [Programming languages and compilers](#programming-languages-and-compilers) (7)
 - [Numerical computing and machine learning](#numerical-computing-and-machine-learning) (10)
-- [Experimental studies and benchmarks](#experimental-studies-and-benchmarks) (6)
+- [Experimental studies and benchmarks](#experimental-studies-and-benchmarks) (7)
 - [Version control and infrastructure](#version-control-and-infrastructure) (7)
 - [Data management and software engineering](#data-management-and-software-engineering) (10)
 - [Agent architectures and memory](#agent-architectures-and-memory) (6)
 - [Discontinued projects](#discontinued-projects) (9)
-- [Application software and publishing](#application-software-and-publishing) (7)
+- [Application software and publishing](#application-software-and-publishing) (8)
 - [Exploratory implementations](#exploratory-implementations) (4)
 - [Forks](#forks) (25)
 - [Archived](#archived) (7)
@@ -41,6 +41,7 @@ Project | Language | Description | Topics
 [stickman](https://github.com/LynnColeArt/stickman) | Zig | Exports keyframe animations of articulated figures and B-spline surfaces as GLB files. Its MCP server previews proposed edits before applying them to a shared scene. | 3d-graphics, 3d-modeling, animation, gltf, linux, macos, mcp, zig
 [trace-it](https://github.com/LynnColeArt/trace-it) | Zig | Traces RGB bitmaps into editable SVG layers. Under a convex shape model, it tests possible stacking orders and can reconstruct hidden portions of objects. | bitmap-tracing, computer-vision, image-processing, vectorization, zig
 [underpaint-brushes](https://github.com/LynnColeArt/underpaint-brushes) | JavaScript | Pairs editable brush artwork with pressure and spacing settings, stroke previews and installable brush packs for Underpaint. | —
+[underpaint-sunset-lab](https://github.com/LynnColeArt/underpaint-sunset-lab) | Zig | Generates animated sunsets with camera motion, reflections and moving silhouettes. Exports scene elements to separate animation tracks in Underpaint. | animation, digital-art, mcp, procedural-art, zig
 
 ## Audio and video processing
 
@@ -62,7 +63,7 @@ Project | Language | Description | Topics
 [gwbc](https://github.com/LynnColeArt/gwbc) | Zig | Compiles a subset of line-numbered GW-BASIC through Zig to standalone Linux x86-64 executables. | compiler, gw-basic, zig
 [Intercal4](https://github.com/LynnColeArt/Intercal4) | — | Satirical language specification that expresses administrative rules as syntactic and runtime constraints. | esolang, intercal, programming-language, satire
 [Phlame](https://github.com/LynnColeArt/Phlame) | Go | Studies whether trained representations can execute PHP-derived programs subject to explicit contracts on results and side effects. | associative-memory, go, programming-language
-[ruby-tumbler-](https://github.com/LynnColeArt/ruby-tumbler-) | — | Proposal for a native Ruby compiler. No implementation yet. | compiler, ruby
+[ruby-tumbler](https://github.com/LynnColeArt/ruby-tumbler) | Ruby | Compiles selected Ruby methods ahead of time into native CRuby extensions with runtime guards. A separate runtime supports a Ruby subset and builds standalone Linux executables for small Rack applications. | compiler, ruby
 [shorthand](https://github.com/LynnColeArt/shorthand) | Zig | Reimplements the ShortHand server-side scripting language in Zig to study compatibility with its original runtime. | programming-language, scripting-language, web-development, zig
 [ziggify](https://github.com/LynnColeArt/ziggify) | Zig | Records the behavior of an existing program and compares a Zig port against those observations during migration. | code-migration, regression-testing, software-testing, zig
 
@@ -86,6 +87,7 @@ Project | Language | Description | Topics
 Project | Language | Description | Topics
 --- | --- | --- | ---
 [ai-hotbox](https://github.com/LynnColeArt/ai-hotbox) | Python | Replicates an activation steering experiment and uses physiological control conditions to test whether first-person reports establish subjective experience. | activation-steering, llm, python, reproducibility
+[astra-geometric-reasoning](https://github.com/LynnColeArt/astra-geometric-reasoning) | Python | Tests whether GPT-2 follows the relevant chain of implications when two chains yield opposite answers. Matched training runs and interventions on attention heads distinguish proof generation from verdict selection. | —
 [darwin-go-del](https://github.com/LynnColeArt/darwin-go-del) | Go | Reimplements the Darwin Gödel Machine control loop in Go to manage an archive of agents and evaluate successive modifications. | ai-agents, go, self-improvement
 [glamin-experiment-1](https://github.com/LynnColeArt/glamin-experiment-1) | C++ | Integrates the Glamin runtime with a llama.cpp inference graph to study executable associative memory during transformer inference. | associative-memory, cpp, fortran, llama-cpp, llm, llm-inference, qwen, qwen3, vector-search
 [invoice-manager-go](https://github.com/LynnColeArt/invoice-manager-go) | Go | Code generation case study in which a Go service governs invoice state and tax calculations, React provides the interface and LuaLaTeX renders documents. | code-generation, gemma, go, invoicing, latex, react
@@ -98,7 +100,7 @@ Project | Language | Description | Topics
 --- | --- | --- | ---
 [flocigo](https://github.com/LynnColeArt/flocigo) | Go | Ports eight AWS-compatible service emulators from Floci to Go for local use as a server or embedded library. | aws, aws-emulator, go, local-development
 [gat](https://github.com/LynnColeArt/gat) | Go | Manages Git identities and switches account settings and optional SSH identities across repositories. | cli, git, go
-[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Zig | Publishes Git commit identifiers through the BitTorrent distributed hash table and transfers packfiles as torrents. | bittorrent, distributed-systems, git, peer-to-peer, zig
+[gittorrent](https://github.com/LynnColeArt/gittorrent) (HAV Protocol is the intended successor and remains under development) | Zig | Publishes Git references in signed profiles through the BitTorrent distributed hash table and transfers packfiles as torrents. It supports IPv6 peers and optional NAT-PMP port mapping. | bittorrent, distributed-systems, git, peer-to-peer, zig
 [homebrew-tools](https://github.com/LynnColeArt/homebrew-tools) | Ruby | Homebrew formulae compile Stick Man and Region 127 locally from source on macOS. Region 127 also builds from source on Linux. | build-from-source, homebrew, homebrew-tap, macos, ruby, zig
 [hubnot](https://github.com/LynnColeArt/hubnot) (HAV Protocol is the intended successor and remains under development) | Go | Stores signed collaboration records in Git references so that repository remotes transport discussions, policies and review evidence alongside code. | collaboration, distributed-systems, git, go
 [region127](https://github.com/LynnColeArt/region127) | Zig | Ports eight Flocigo services to Zig and adds CloudWatch Logs and Metrics emulation for local HTTP or embedded use. | aws, aws-emulator, integration-testing, local-development, zig
@@ -152,6 +154,7 @@ Project | Language | Description | Topics
 [better-cal](https://github.com/LynnColeArt/better-cal) | Go | Documents Cal.diy interface contracts and supplies test fixtures for an independent scheduling implementation. | api-contracts, go, scheduling
 [invoice-manager](https://github.com/LynnColeArt/invoice-manager) | Zig | Defines a billing application for technical consulting with a Next.js interface, a Zig service and persistent storage in ShovelerDB. | invoicing, nextjs, shovelerdb, zig
 [lynncoleart-website](https://github.com/LynnColeArt/lynncoleart-website) | Nunjucks | Contains the Eleventy templates and supporting assets for the articles, galleries and feeds on Lynn Cole’s website. | eleventy, nunjucks, personal-website
+[picked-sized](https://github.com/LynnColeArt/picked-sized) | TypeScript | PocketSized is a browser-based slide editor for arranging layers and animating elements on a canvas. An export frame defines the visible area of each slide. | —
 [school-calc](https://github.com/LynnColeArt/school-calc) | TypeScript | Presents intermediate steps in secondary-school mathematics problems so that readers can inspect the calculation. | calculator, mathematics, typescript
 [The-Claudinator](https://github.com/LynnColeArt/The-Claudinator) | JavaScript | Exports individual Claude conversations from a Chromium browser as JSON files. | chrome-extension, claude, data-export, javascript, json
 [wordling](https://github.com/LynnColeArt/wordling) | Python | Reimplements WordPerfect 5.1 for DOS on Linux in Go, retaining native document formats and companion files. | bubbletea, go, word-processor, wordperfect

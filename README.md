@@ -12,15 +12,15 @@ The subject index assigns each repository to one principal area. The topic index
 
 Subject | Scope | Repositories
 --- | --- | ---:
-[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 19
+[Computer graphics and image processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#computer-graphics-and-image-processing) | Surface reconstruction, vectorization, texture painting and animation | 20
 [Audio and video processing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#audio-and-video-processing) | Speech transcription, voice transformation, screen capture and video editing | 7
 [Programming languages and compilers](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#programming-languages-and-compilers) | Language design, compilation and behavioral comparison of implementations | 7
 [Numerical computing and machine learning](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#numerical-computing-and-machine-learning) | Array operations, linear algebra, heterogeneous computation and model inference | 10
-[Experimental studies and benchmarks](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#experimental-studies-and-benchmarks) | Reproducibility, associative memory and evaluation of coding agents | 6
+[Experimental studies and benchmarks](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#experimental-studies-and-benchmarks) | Reproducibility, associative memory, deductive reasoning and evaluation of coding agents | 7
 [Version control and infrastructure](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#version-control-and-infrastructure) | Distributed Git protocols, repository collaboration and local service emulation | 7
 [Data management and software engineering](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#data-management-and-software-engineering) | Embedded databases, document conversion, package management and static analysis | 10
 [Agent architectures and memory](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#agent-architectures-and-memory) | Persistent state, memory organization and access to external services | 6
-[Application software and publishing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#application-software-and-publishing) | Word processing, document production and web publishing | 7
+[Application software and publishing](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#application-software-and-publishing) | Word processing, slide editing, document production and web publishing | 8
 [Exploratory implementations](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#exploratory-implementations) | Text encoding, document transformation and application test cases | 4
 
 [Discontinued projects (9)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#discontinued-projects) · [Forks (25)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#forks) · [Archived (7)](https://github.com/LynnColeArt/LynnColeArt/blob/main/CATALOG.md#archived)
